@@ -24,3 +24,7 @@
 
 | インデックス | ファイル名 | 概要 | 作成日 |
 |---|---|---|---|
+| A0001 | A0001_system-architecture.md | システムアーキテクチャ設計（PWA構成・ディレクトリ） | 2026-05-23 |
+| D0001 | D0001_kanji-data-schema.md | 漢字データスキーマ設計（KanjiEntry/VocabItem） | 2026-05-23 |
+| F0001 | F0001_worksheet-layout-design.md | ワークシートレイアウト設計（縦書きA4・CSS方針） | 2026-05-23 |
+| S0001 | S0001_kanji-print-generator-spec.md | 漢字書き取り練習プリント自動生成アプリ 機能仕様書 | 2026-05-23 |
