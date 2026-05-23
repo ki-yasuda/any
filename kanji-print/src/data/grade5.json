@@ -1,0 +1,6339 @@
+{
+  "grade": 5,
+  "total": 158,
+  "entries": [
+    {
+      "kanji": "久",
+      "grade": 5,
+      "on": [
+        "キュウ",
+        "ク"
+      ],
+      "kun": [
+        "ひさ.しい"
+      ],
+      "stroke_count": 3,
+      "vocabulary": [
+        {
+          "id": "5-4e45-4e45",
+          "word": "久",
+          "parts": [
+            {
+              "kanji": "久",
+              "reading": "ひさ"
+            }
+          ],
+          "okurigana": "しい",
+          "before": "",
+          "after": "ぶりの雨。"
+        },
+        {
+          "id": "5-4e45-6c384e45",
+          "word": "永久",
+          "parts": [
+            {
+              "kanji": "永",
+              "reading": "えい"
+            },
+            {
+              "kanji": "久",
+              "reading": "きゅう"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "に。"
+        }
+      ]
+    },
+    {
+      "kanji": "仏",
+      "grade": 5,
+      "on": [
+        "フツ",
+        "ブツ"
+      ],
+      "kun": [
+        "ほとけ"
+      ],
+      "stroke_count": 4,
+      "vocabulary": [
+        {
+          "id": "5-4ecf-4ecf",
+          "word": "仏",
+          "parts": [
+            {
+              "kanji": "仏",
+              "reading": "ほとけ"
+            }
+          ],
+          "okurigana": "",
+          "before": "知らぬが",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "仮",
+      "grade": 5,
+      "on": [
+        "カ",
+        "ケ"
+      ],
+      "kun": [
+        "かり",
+        "かり-"
+      ],
+      "stroke_count": 6,
+      "vocabulary": [
+        {
+          "id": "5-4eee-4eee9762",
+          "word": "仮面",
+          "parts": [
+            {
+              "kanji": "仮",
+              "reading": "か"
+            },
+            {
+              "kanji": "面",
+              "reading": "めん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "をつける。"
+        },
+        {
+          "id": "5-4eee-4eee",
+          "word": "仮",
+          "parts": [
+            {
+              "kanji": "仮",
+              "reading": "かり"
+            }
+          ],
+          "okurigana": "",
+          "before": "ここは",
+          "after": "住まいです。"
+        }
+      ]
+    },
+    {
+      "kanji": "件",
+      "grade": 5,
+      "on": [
+        "ケン"
+      ],
+      "kun": [
+        "くだん"
+      ],
+      "stroke_count": 6,
+      "vocabulary": [
+        {
+          "id": "5-4ef6-4e8b4ef6",
+          "word": "事件",
+          "parts": [
+            {
+              "kanji": "事",
+              "reading": "じ"
+            },
+            {
+              "kanji": "件",
+              "reading": "けん"
+            }
+          ],
+          "okurigana": "",
+          "before": "重大な",
+          "after": "。"
+        },
+        {
+          "id": "5-4ef6-89814ef6",
+          "word": "要件",
+          "parts": [
+            {
+              "kanji": "要",
+              "reading": "よう"
+            },
+            {
+              "kanji": "件",
+              "reading": "けん"
+            }
+          ],
+          "okurigana": "",
+          "before": "大切な",
+          "after": "を伝える。"
+        }
+      ]
+    },
+    {
+      "kanji": "任",
+      "grade": 5,
+      "on": [
+        "ニン"
+      ],
+      "kun": [
+        "まか.す",
+        "まか.せる"
+      ],
+      "stroke_count": 6,
+      "vocabulary": [
+        {
+          "id": "5-4efb-4efb",
+          "word": "任",
+          "parts": [
+            {
+              "kanji": "任",
+              "reading": "まか"
+            }
+          ],
+          "okurigana": "せる",
+          "before": "仕事を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "似",
+      "grade": 5,
+      "on": [
+        "ジ"
+      ],
+      "kun": [
+        "に.る",
+        "ひ.る"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-4f3c-4f3c",
+          "word": "似",
+          "parts": [
+            {
+              "kanji": "似",
+              "reading": "に"
+            }
+          ],
+          "okurigana": "る",
+          "before": "兄弟は",
+          "after": "ものです。"
+        }
+      ]
+    },
+    {
+      "kanji": "余",
+      "grade": 5,
+      "on": [
+        "ヨ"
+      ],
+      "kun": [
+        "あま.す",
+        "あま.り",
+        "あま.る",
+        "あんま.り"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-4f59-4f59",
+          "word": "余",
+          "parts": [
+            {
+              "kanji": "余",
+              "reading": "あま"
+            }
+          ],
+          "okurigana": "る",
+          "before": "目にふるまいが",
+          "after": "。"
+        },
+        {
+          "id": "5-4f59-4f595730",
+          "word": "余地",
+          "parts": [
+            {
+              "kanji": "余",
+              "reading": "よ"
+            },
+            {
+              "kanji": "地",
+              "reading": "ち"
+            }
+          ],
+          "okurigana": "",
+          "before": "弁解の",
+          "after": "はない。"
+        }
+      ]
+    },
+    {
+      "kanji": "価",
+      "grade": 5,
+      "on": [
+        "カ",
+        "ケ"
+      ],
+      "kun": [
+        "あたい"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-4fa1-72694fa1",
+          "word": "物価",
+          "parts": [
+            {
+              "kanji": "物",
+              "reading": "ぶっ"
+            },
+            {
+              "kanji": "価",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "があがる。"
+        },
+        {
+          "id": "5-4fa1-8a554fa1",
+          "word": "評価",
+          "parts": [
+            {
+              "kanji": "評",
+              "reading": "ひょう"
+            },
+            {
+              "kanji": "価",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "する",
+          "before": "作品を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "修",
+      "grade": 5,
+      "on": [
+        "シュ",
+        "シュウ"
+      ],
+      "kun": [
+        "おさ.まる",
+        "おさ.める"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-4fee-4fee5fa9",
+          "word": "修復",
+          "parts": [
+            {
+              "kanji": "修",
+              "reading": "しゅう"
+            },
+            {
+              "kanji": "復",
+              "reading": "ふく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "友だちとの仲を",
+          "after": "する。"
+        },
+        {
+          "id": "5-4fee-4fee",
+          "word": "修",
+          "parts": [
+            {
+              "kanji": "修",
+              "reading": "おさ"
+            }
+          ],
+          "okurigana": "める",
+          "before": "医学を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "備",
+      "grade": 5,
+      "on": [
+        "ビ"
+      ],
+      "kun": [
+        "そな.える",
+        "そな.わる",
+        "つぶさ.に"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-5099-5099",
+          "word": "備",
+          "parts": [
+            {
+              "kanji": "備",
+              "reading": "そな"
+            }
+          ],
+          "okurigana": "わる",
+          "before": "気品が",
+          "after": "。"
+        },
+        {
+          "id": "5-5099-509954c1",
+          "word": "備品",
+          "parts": [
+            {
+              "kanji": "備",
+              "reading": "び"
+            },
+            {
+              "kanji": "品",
+              "reading": "ひん"
+            }
+          ],
+          "okurigana": "",
+          "before": "学校の",
+          "after": "は大切に。"
+        }
+      ]
+    },
+    {
+      "kanji": "像",
+      "grade": 5,
+      "on": [
+        "ゾウ"
+      ],
+      "kun": [],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-50cf-4ecf50cf",
+          "word": "仏像",
+          "parts": [
+            {
+              "kanji": "仏",
+              "reading": "ぶつ"
+            },
+            {
+              "kanji": "像",
+              "reading": "ぞう"
+            }
+          ],
+          "okurigana": "",
+          "before": "お寺で",
+          "after": "を見る。"
+        }
+      ]
+    },
+    {
+      "kanji": "再",
+      "grade": 5,
+      "on": [
+        "サ",
+        "サイ"
+      ],
+      "kun": [
+        "ふたた.び"
+      ],
+      "stroke_count": 6,
+      "vocabulary": [
+        {
+          "id": "5-518d-518d",
+          "word": "再",
+          "parts": [
+            {
+              "kanji": "再",
+              "reading": "ふたた"
+            }
+          ],
+          "okurigana": "び",
+          "before": "いつか",
+          "after": "会いましょう。"
+        },
+        {
+          "id": "5-518d-518d4f1a",
+          "word": "再会",
+          "parts": [
+            {
+              "kanji": "再",
+              "reading": "さい"
+            },
+            {
+              "kanji": "会",
+              "reading": "かい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "友達と",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "刊",
+      "grade": 5,
+      "on": [
+        "カン"
+      ],
+      "kun": [],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-520a-520a884c",
+          "word": "刊行",
+          "parts": [
+            {
+              "kanji": "刊",
+              "reading": "かん"
+            },
+            {
+              "kanji": "行",
+              "reading": "こう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "ざっしを",
+          "after": "する。"
+        },
+        {
+          "id": "5-520a-65b0520a",
+          "word": "新刊",
+          "parts": [
+            {
+              "kanji": "新",
+              "reading": "しん"
+            },
+            {
+              "kanji": "刊",
+              "reading": "かん"
+            }
+          ],
+          "okurigana": "",
+          "before": "待ちわびた",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "判",
+      "grade": 5,
+      "on": [
+        "ハン",
+        "バン"
+      ],
+      "kun": [
+        "わか.る"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-5224-522465ad",
+          "word": "判断",
+          "parts": [
+            {
+              "kanji": "判",
+              "reading": "はん"
+            },
+            {
+              "kanji": "断",
+              "reading": "だん"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "を下す。"
+        },
+        {
+          "id": "5-5224-71217f6a52246c7a",
+          "word": "無罪判決",
+          "parts": [
+            {
+              "kanji": "無",
+              "reading": "む"
+            },
+            {
+              "kanji": "罪",
+              "reading": "ざい"
+            },
+            {
+              "kanji": "判",
+              "reading": "はん"
+            },
+            {
+              "kanji": "決",
+              "reading": "けつ"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を受ける。"
+        }
+      ]
+    },
+    {
+      "kanji": "制",
+      "grade": 5,
+      "on": [
+        "セイ"
+      ],
+      "kun": [],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-5236-52365b9a",
+          "word": "制定",
+          "parts": [
+            {
+              "kanji": "制",
+              "reading": "せい"
+            },
+            {
+              "kanji": "定",
+              "reading": "てい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "条例を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "則",
+      "grade": 5,
+      "on": [
+        "ソク"
+      ],
+      "kun": [
+        "すなわち",
+        "のっと.る",
+        "のり"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-5247-898f5247",
+          "word": "規則",
+          "parts": [
+            {
+              "kanji": "規",
+              "reading": "き"
+            },
+            {
+              "kanji": "則",
+              "reading": "そく"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を守ろう。"
+        }
+      ]
+    },
+    {
+      "kanji": "効",
+      "grade": 5,
+      "on": [
+        "コウ"
+      ],
+      "kun": [
+        "き.く",
+        "ききめ",
+        "なら.う"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-52b9-52b9679c",
+          "word": "効果",
+          "parts": [
+            {
+              "kanji": "効",
+              "reading": "こう"
+            },
+            {
+              "kanji": "果",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "",
+          "before": "薬の",
+          "after": "。"
+        },
+        {
+          "id": "5-52b9-52b9",
+          "word": "効",
+          "parts": [
+            {
+              "kanji": "効",
+              "reading": "き"
+            }
+          ],
+          "okurigana": "く",
+          "before": "かぜ薬が",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "務",
+      "grade": 5,
+      "on": [
+        "ム"
+      ],
+      "kun": [
+        "つと.める"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-52d9-52d9",
+          "word": "務",
+          "parts": [
+            {
+              "kanji": "務",
+              "reading": "つと"
+            }
+          ],
+          "okurigana": "める",
+          "before": "司会を",
+          "after": "。"
+        },
+        {
+          "id": "5-52d9-696d52d9",
+          "word": "業務",
+          "parts": [
+            {
+              "kanji": "業",
+              "reading": "ぎょう"
+            },
+            {
+              "kanji": "務",
+              "reading": "む"
+            }
+          ],
+          "okurigana": "",
+          "before": "本日の",
+          "after": "は終わりました。"
+        }
+      ]
+    },
+    {
+      "kanji": "勢",
+      "grade": 5,
+      "on": [
+        "セイ",
+        "ゼイ"
+      ],
+      "kun": [
+        "いきお.い",
+        "はずみ"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-52e2-52e2",
+          "word": "勢",
+          "parts": [
+            {
+              "kanji": "勢",
+              "reading": "いきお"
+            }
+          ],
+          "okurigana": "い",
+          "before": "火の",
+          "after": "が強い。"
+        },
+        {
+          "id": "5-52e2-5f6252e2",
+          "word": "形勢",
+          "parts": [
+            {
+              "kanji": "形",
+              "reading": "けい"
+            },
+            {
+              "kanji": "勢",
+              "reading": "せい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "が逆転する。"
+        }
+      ]
+    },
+    {
+      "kanji": "厚",
+      "grade": 5,
+      "on": [
+        "コウ"
+      ],
+      "kun": [
+        "あか",
+        "あつ.い"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-539a-539a",
+          "word": "厚",
+          "parts": [
+            {
+              "kanji": "厚",
+              "reading": "あつ"
+            }
+          ],
+          "okurigana": "い",
+          "before": "",
+          "after": "本を読む。"
+        }
+      ]
+    },
+    {
+      "kanji": "句",
+      "grade": 5,
+      "on": [
+        "ク"
+      ],
+      "kun": [],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-53e5-658753e5",
+          "word": "文句",
+          "parts": [
+            {
+              "kanji": "文",
+              "reading": "もん"
+            },
+            {
+              "kanji": "句",
+              "reading": "く"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "は言いません。"
+        },
+        {
+          "id": "5-53e5-4ff353e5",
+          "word": "俳句",
+          "parts": [
+            {
+              "kanji": "俳",
+              "reading": "はい"
+            },
+            {
+              "kanji": "句",
+              "reading": "く"
+            }
+          ],
+          "okurigana": "",
+          "before": "日本の",
+          "after": "を読む。"
+        }
+      ]
+    },
+    {
+      "kanji": "可",
+      "grade": 5,
+      "on": [
+        "カ",
+        "コク"
+      ],
+      "kun": [
+        "-べ.き",
+        "-べ.し"
+      ],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-53ef-53ef6c7a",
+          "word": "可決",
+          "parts": [
+            {
+              "kanji": "可",
+              "reading": "か"
+            },
+            {
+              "kanji": "決",
+              "reading": "けつ"
+            }
+          ],
+          "okurigana": "される",
+          "before": "法案が",
+          "after": "される。"
+        },
+        {
+          "id": "5-53ef-8a3153ef",
+          "word": "許可",
+          "parts": [
+            {
+              "kanji": "許",
+              "reading": "きょ"
+            },
+            {
+              "kanji": "可",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "する",
+          "before": "利用を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "営",
+      "grade": 5,
+      "on": [
+        "エイ"
+      ],
+      "kun": [
+        "いとな.み",
+        "いとな.む"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-55b6-55b6696d66429593",
+          "word": "営業時間",
+          "parts": [
+            {
+              "kanji": "営",
+              "reading": "えい"
+            },
+            {
+              "kanji": "業",
+              "reading": "ぎょう"
+            },
+            {
+              "kanji": "時",
+              "reading": "じ"
+            },
+            {
+              "kanji": "間",
+              "reading": "かん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "。"
+        },
+        {
+          "id": "5-55b6-55b6",
+          "word": "営",
+          "parts": [
+            {
+              "kanji": "営",
+              "reading": "いとな"
+            }
+          ],
+          "okurigana": "む",
+          "before": "商売を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "因",
+      "grade": 5,
+      "on": [
+        "イン"
+      ],
+      "kun": [
+        "ちな.む",
+        "よ.る"
+      ],
+      "stroke_count": 6,
+      "vocabulary": [
+        {
+          "id": "5-56e0-539f56e0",
+          "word": "原因",
+          "parts": [
+            {
+              "kanji": "原",
+              "reading": "げん"
+            },
+            {
+              "kanji": "因",
+              "reading": "いん"
+            }
+          ],
+          "okurigana": "",
+          "before": "川の",
+          "after": "を探す。"
+        },
+        {
+          "id": "5-56e0-898156e0",
+          "word": "要因",
+          "parts": [
+            {
+              "kanji": "要",
+              "reading": "よう"
+            },
+            {
+              "kanji": "因",
+              "reading": "いん"
+            }
+          ],
+          "okurigana": "",
+          "before": "問題の",
+          "after": "を調べる。"
+        }
+      ]
+    },
+    {
+      "kanji": "団",
+      "grade": 5,
+      "on": [
+        "ダン",
+        "トン"
+      ],
+      "kun": [
+        "かたまり",
+        "まる.い"
+      ],
+      "stroke_count": 6,
+      "vocabulary": [
+        {
+          "id": "5-56e3-56e34f53",
+          "word": "団体",
+          "parts": [
+            {
+              "kanji": "団",
+              "reading": "だん"
+            },
+            {
+              "kanji": "体",
+              "reading": "たい"
+            }
+          ],
+          "okurigana": "に所属する",
+          "before": "",
+          "after": "に所属する。"
+        }
+      ]
+    },
+    {
+      "kanji": "圧",
+      "grade": 5,
+      "on": [
+        "アツ",
+        "エン",
+        "オウ"
+      ],
+      "kun": [
+        "お.さえる",
+        "お.す",
+        "おさ.える",
+        "へ.す"
+      ],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-5727-5727529b",
+          "word": "圧力",
+          "parts": [
+            {
+              "kanji": "圧",
+              "reading": "あつ"
+            },
+            {
+              "kanji": "力",
+              "reading": "りょく"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "が高い。"
+        },
+        {
+          "id": "5-5727-6c175727",
+          "word": "気圧",
+          "parts": [
+            {
+              "kanji": "気",
+              "reading": "き"
+            },
+            {
+              "kanji": "圧",
+              "reading": "あつ"
+            }
+          ],
+          "okurigana": "",
+          "before": "低",
+          "after": "になる。"
+        }
+      ]
+    },
+    {
+      "kanji": "在",
+      "grade": 5,
+      "on": [
+        "ザイ"
+      ],
+      "kun": [
+        "あ.る"
+      ],
+      "stroke_count": 6,
+      "vocabulary": [
+        {
+          "id": "5-5728-4e0d5728",
+          "word": "不在",
+          "parts": [
+            {
+              "kanji": "不",
+              "reading": "ふ"
+            },
+            {
+              "kanji": "在",
+              "reading": "ざい"
+            }
+          ],
+          "okurigana": "",
+          "before": "彼の家は",
+          "after": "でした。"
+        },
+        {
+          "id": "5-5728-5728",
+          "word": "在",
+          "parts": [
+            {
+              "kanji": "在",
+              "reading": "あ"
+            }
+          ],
+          "okurigana": "り",
+          "before": "心の",
+          "after": "方。"
+        }
+      ]
+    },
+    {
+      "kanji": "均",
+      "grade": 5,
+      "on": [
+        "キン"
+      ],
+      "kun": [
+        "なら.す"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-5747-57477b49",
+          "word": "均等",
+          "parts": [
+            {
+              "kanji": "均",
+              "reading": "きん"
+            },
+            {
+              "kanji": "等",
+              "reading": "とう"
+            }
+          ],
+          "okurigana": "に分ける",
+          "before": "ケーキを",
+          "after": "に分ける。"
+        },
+        {
+          "id": "5-5747-5e735747",
+          "word": "平均",
+          "parts": [
+            {
+              "kanji": "平",
+              "reading": "へい"
+            },
+            {
+              "kanji": "均",
+              "reading": "きん"
+            }
+          ],
+          "okurigana": "",
+          "before": "クラスの",
+          "after": "を出す。"
+        }
+      ]
+    },
+    {
+      "kanji": "基",
+      "grade": 5,
+      "on": [
+        "キ"
+      ],
+      "kun": [
+        "もと",
+        "もとい"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-57fa-57fa672c",
+          "word": "基本",
+          "parts": [
+            {
+              "kanji": "基",
+              "reading": "き"
+            },
+            {
+              "kanji": "本",
+              "reading": "ほん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "をしっかり学ぼう。"
+        },
+        {
+          "id": "5-57fa-57fa5730",
+          "word": "基地",
+          "parts": [
+            {
+              "kanji": "基",
+              "reading": "き"
+            },
+            {
+              "kanji": "地",
+              "reading": "ち"
+            }
+          ],
+          "okurigana": "",
+          "before": "宇宙",
+          "after": "を作る。"
+        }
+      ]
+    },
+    {
+      "kanji": "報",
+      "grade": 5,
+      "on": [
+        "ホウ"
+      ],
+      "kun": [
+        "むく.いる"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-5831-5831544a",
+          "word": "報告",
+          "parts": [
+            {
+              "kanji": "報",
+              "reading": "ほう"
+            },
+            {
+              "kanji": "告",
+              "reading": "こく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "経過を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "境",
+      "grade": 5,
+      "on": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kun": [
+        "さかい"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-5883-588376ee",
+          "word": "境目",
+          "parts": [
+            {
+              "kanji": "境",
+              "reading": "さかい"
+            },
+            {
+              "kanji": "目",
+              "reading": "め"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "がない。"
+        },
+        {
+          "id": "5-5883-74b05883",
+          "word": "環境",
+          "parts": [
+            {
+              "kanji": "環",
+              "reading": "かん"
+            },
+            {
+              "kanji": "境",
+              "reading": "きょう"
+            }
+          ],
+          "okurigana": "",
+          "before": "よい",
+          "after": "で育つ。"
+        }
+      ]
+    },
+    {
+      "kanji": "墓",
+      "grade": 5,
+      "on": [
+        "ボ"
+      ],
+      "kun": [
+        "はか"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-5893-58935834",
+          "word": "墓場",
+          "parts": [
+            {
+              "kanji": "墓",
+              "reading": "は"
+            },
+            {
+              "kanji": "場",
+              "reading": "ば"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "できもだめしをする。"
+        },
+        {
+          "id": "5-5893-58935730",
+          "word": "墓地",
+          "parts": [
+            {
+              "kanji": "墓",
+              "reading": "ぼ"
+            },
+            {
+              "kanji": "地",
+              "reading": "ち"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を通りぬける。"
+        }
+      ]
+    },
+    {
+      "kanji": "増",
+      "grade": 5,
+      "on": [
+        "ゾウ"
+      ],
+      "kun": [
+        "ふ.える",
+        "ふ.やす",
+        "ま.し",
+        "ま.す"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-5897-5897",
+          "word": "増",
+          "parts": [
+            {
+              "kanji": "増",
+              "reading": "ふ"
+            }
+          ],
+          "okurigana": "える",
+          "before": "宿題が",
+          "after": "。"
+        },
+        {
+          "id": "5-5897-58976c34",
+          "word": "増水",
+          "parts": [
+            {
+              "kanji": "増",
+              "reading": "ぞう"
+            },
+            {
+              "kanji": "水",
+              "reading": "すい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "川の水が",
+          "after": "する。"
+        },
+        {
+          "id": "5-5897-5897",
+          "word": "増",
+          "parts": [
+            {
+              "kanji": "増",
+              "reading": "ま"
+            }
+          ],
+          "okurigana": "す",
+          "before": "体重が",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "夢",
+      "grade": 5,
+      "on": [
+        "ボウ",
+        "ム"
+      ],
+      "kun": [
+        "くら.い",
+        "ゆめ",
+        "ゆめ.みる"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-5922-5922",
+          "word": "夢",
+          "parts": [
+            {
+              "kanji": "夢",
+              "reading": "ゆめ"
+            }
+          ],
+          "okurigana": "",
+          "before": "夢は医師になることです。",
+          "after": ""
+        },
+        {
+          "id": "5-5922-59224e2d",
+          "word": "夢中",
+          "parts": [
+            {
+              "kanji": "夢",
+              "reading": "む"
+            },
+            {
+              "kanji": "中",
+              "reading": "ちゅう"
+            }
+          ],
+          "okurigana": "",
+          "before": "ゲームに",
+          "after": "です。"
+        }
+      ]
+    },
+    {
+      "kanji": "妻",
+      "grade": 5,
+      "on": [
+        "サイ"
+      ],
+      "kun": [
+        "つま"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-59bb-59bb",
+          "word": "妻",
+          "parts": [
+            {
+              "kanji": "妻",
+              "reading": "つま"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "といっしょに出かける。"
+        },
+        {
+          "id": "5-59bb-59bb5b50",
+          "word": "妻子",
+          "parts": [
+            {
+              "kanji": "妻",
+              "reading": "さい"
+            },
+            {
+              "kanji": "子",
+              "reading": "し"
+            }
+          ],
+          "okurigana": "を養う",
+          "before": "",
+          "after": "を養う。"
+        }
+      ]
+    },
+    {
+      "kanji": "婦",
+      "grade": 5,
+      "on": [
+        "フ"
+      ],
+      "kun": [
+        "よめ"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-5a66-4e3b5a66",
+          "word": "主婦",
+          "parts": [
+            {
+              "kanji": "主",
+              "reading": "しゅ"
+            },
+            {
+              "kanji": "婦",
+              "reading": "ふ"
+            }
+          ],
+          "okurigana": "",
+          "before": "お母さんは",
+          "after": "です。"
+        }
+      ]
+    },
+    {
+      "kanji": "容",
+      "grade": 5,
+      "on": [
+        "ヨウ"
+      ],
+      "kun": [
+        "い.れる"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-5bb9-5bb97a4d",
+          "word": "容積",
+          "parts": [
+            {
+              "kanji": "容",
+              "reading": "よう"
+            },
+            {
+              "kanji": "積",
+              "reading": "せき"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を測定する。"
+        }
+      ]
+    },
+    {
+      "kanji": "寄",
+      "grade": 5,
+      "on": [
+        "キ"
+      ],
+      "kun": [
+        "-よ.り",
+        "よ.せる",
+        "よ.る"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-5bc4-5bc44ed8",
+          "word": "寄付",
+          "parts": [
+            {
+              "kanji": "寄",
+              "reading": "き"
+            },
+            {
+              "kanji": "付",
+              "reading": "ふ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "をつのる。"
+        },
+        {
+          "id": "5-5bc4-5bc4",
+          "word": "寄",
+          "parts": [
+            {
+              "kanji": "寄",
+              "reading": "よ"
+            }
+          ],
+          "okurigana": "る",
+          "before": "先生のそばに",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "富",
+      "grade": 5,
+      "on": [
+        "フ",
+        "フウ"
+      ],
+      "kun": [
+        "と.む",
+        "とみ"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-5bcc-8c4a",
+          "word": "豊",
+          "parts": [
+            {
+              "kanji": "豊",
+              "reading": "ゆた"
+            }
+          ],
+          "okurigana": "か",
+          "before": "",
+          "after": "な海の幸。"
+        }
+      ]
+    },
+    {
+      "kanji": "導",
+      "grade": 5,
+      "on": [
+        "ドウ"
+      ],
+      "kun": [
+        "みちび.く"
+      ],
+      "stroke_count": 15,
+      "vocabulary": [
+        {
+          "id": "5-5c0e-5c0e",
+          "word": "導",
+          "parts": [
+            {
+              "kanji": "導",
+              "reading": "みちび"
+            }
+          ],
+          "okurigana": "く",
+          "before": "正しい道に",
+          "after": "。"
+        },
+        {
+          "id": "5-5c0e-63075c0e",
+          "word": "指導",
+          "parts": [
+            {
+              "kanji": "指",
+              "reading": "し"
+            },
+            {
+              "kanji": "導",
+              "reading": "どう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "きびしく",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "居",
+      "grade": 5,
+      "on": [
+        "キョ",
+        "コ"
+      ],
+      "kun": [
+        "-い",
+        "い.る",
+        "お.る"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-5c45-5c45",
+          "word": "居",
+          "parts": [
+            {
+              "kanji": "居",
+              "reading": "い"
+            }
+          ],
+          "okurigana": "る",
+          "before": "部屋に人が",
+          "after": "。"
+        },
+        {
+          "id": "5-5c45-65b05c45",
+          "word": "新居",
+          "parts": [
+            {
+              "kanji": "新",
+              "reading": "しん"
+            },
+            {
+              "kanji": "居",
+              "reading": "きょ"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "に引っこしする。"
+        }
+      ]
+    },
+    {
+      "kanji": "属",
+      "grade": 5,
+      "on": [
+        "ショク",
+        "ゾク"
+      ],
+      "kun": [
+        "さかん",
+        "つく",
+        "やから"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-5c5e-62405c5e",
+          "word": "所属",
+          "parts": [
+            {
+              "kanji": "所",
+              "reading": "しょ"
+            },
+            {
+              "kanji": "属",
+              "reading": "ぞく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "団体に",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "布",
+      "grade": 5,
+      "on": [
+        "フ",
+        "ホ"
+      ],
+      "kun": [
+        "きれ",
+        "し.く",
+        "ぬの"
+      ],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-5e03-5e03",
+          "word": "布",
+          "parts": [
+            {
+              "kanji": "布",
+              "reading": "ぬの"
+            }
+          ],
+          "okurigana": "",
+          "before": "火の",
+          "after": "を織る。"
+        }
+      ]
+    },
+    {
+      "kanji": "師",
+      "grade": 5,
+      "on": [
+        "シ"
+      ],
+      "kun": [
+        "いくさ"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-5e2b-65595e2b",
+          "word": "教師",
+          "parts": [
+            {
+              "kanji": "教",
+              "reading": "きょう"
+            },
+            {
+              "kanji": "師",
+              "reading": "し"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "をこころざす。"
+        },
+        {
+          "id": "5-5e2b-533b5e2b",
+          "word": "医師",
+          "parts": [
+            {
+              "kanji": "医",
+              "reading": "い"
+            },
+            {
+              "kanji": "師",
+              "reading": "し"
+            }
+          ],
+          "okurigana": "",
+          "before": "夢は",
+          "after": "になることです。"
+        }
+      ]
+    },
+    {
+      "kanji": "常",
+      "grade": 5,
+      "on": [
+        "ジョウ"
+      ],
+      "kun": [
+        "つね",
+        "とこ-"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-5e38-5e388b58",
+          "word": "常識",
+          "parts": [
+            {
+              "kanji": "常",
+              "reading": "じょう"
+            },
+            {
+              "kanji": "識",
+              "reading": "しき"
+            }
+          ],
+          "okurigana": "",
+          "before": "ある行動。",
+          "after": ""
+        },
+        {
+          "id": "5-5e38-5e38",
+          "word": "常",
+          "parts": [
+            {
+              "kanji": "常",
+              "reading": "つね"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "に努力する。"
+        }
+      ]
+    },
+    {
+      "kanji": "幹",
+      "grade": 5,
+      "on": [
+        "カン"
+      ],
+      "kun": [
+        "みき"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-5e79-65b05e797dda",
+          "word": "新幹線",
+          "parts": [
+            {
+              "kanji": "新",
+              "reading": "しん"
+            },
+            {
+              "kanji": "幹",
+              "reading": "かん"
+            },
+            {
+              "kanji": "線",
+              "reading": "せん"
+            }
+          ],
+          "okurigana": "",
+          "before": "世界にほこる",
+          "after": "です。"
+        },
+        {
+          "id": "5-5e79-5e79",
+          "word": "幹",
+          "parts": [
+            {
+              "kanji": "幹",
+              "reading": "みき"
+            }
+          ],
+          "okurigana": "",
+          "before": "木の",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "序",
+      "grade": 5,
+      "on": [
+        "ジョ"
+      ],
+      "kun": [
+        "つい.で",
+        "ついで"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-5e8f-98065e8f",
+          "word": "順序",
+          "parts": [
+            {
+              "kanji": "順",
+              "reading": "じゅん"
+            },
+            {
+              "kanji": "序",
+              "reading": "じょ"
+            }
+          ],
+          "okurigana": "",
+          "before": "よく整列する。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "kanji": "往",
+      "grade": 5,
+      "on": [
+        "オウ"
+      ],
+      "kun": [
+        "い.く",
+        "いにしえ",
+        "さき.に",
+        "ゆ.く"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-5f80-5f805fa9",
+          "word": "往復",
+          "parts": [
+            {
+              "kanji": "往",
+              "reading": "おう"
+            },
+            {
+              "kanji": "復",
+              "reading": "ふく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "学校と家を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "復",
+      "grade": 5,
+      "on": [
+        "フク"
+      ],
+      "kun": [
+        "また"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-5fa9-5fa98208",
+          "word": "復興",
+          "parts": [
+            {
+              "kanji": "復",
+              "reading": "ふっ"
+            },
+            {
+              "kanji": "興",
+              "reading": "こう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "災害から",
+          "after": "する。"
+        },
+        {
+          "id": "5-5fa9-890788fd",
+          "word": "複製",
+          "parts": [
+            {
+              "kanji": "複",
+              "reading": "ふく"
+            },
+            {
+              "kanji": "製",
+              "reading": "せい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "絵画を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "志",
+      "grade": 5,
+      "on": [
+        "シ"
+      ],
+      "kun": [
+        "こころざ.す",
+        "こころざし",
+        "シリング"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-5fd7-610f5fd7",
+          "word": "意志",
+          "parts": [
+            {
+              "kanji": "意",
+              "reading": "い"
+            },
+            {
+              "kanji": "志",
+              "reading": "し"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "が強い。"
+        },
+        {
+          "id": "5-5fd7-5fd7",
+          "word": "志",
+          "parts": [
+            {
+              "kanji": "志",
+              "reading": "こころざし"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "の高い人。"
+        }
+      ]
+    },
+    {
+      "kanji": "応",
+      "grade": 5,
+      "on": [
+        "-ノウ",
+        "オウ",
+        "ヨウ"
+      ],
+      "kun": [
+        "あた.る",
+        "こた.える",
+        "まさに"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-5fdc-5fdc5bfe",
+          "word": "応対",
+          "parts": [
+            {
+              "kanji": "応",
+              "reading": "おう"
+            },
+            {
+              "kanji": "対",
+              "reading": "たい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "ていねいな",
+          "after": "する。"
+        },
+        {
+          "id": "5-5fdc-5fdc",
+          "word": "応",
+          "parts": [
+            {
+              "kanji": "応",
+              "reading": "こた"
+            }
+          ],
+          "okurigana": "える",
+          "before": "期待に",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "快",
+      "grade": 5,
+      "on": [
+        "カイ"
+      ],
+      "kun": [
+        "こころよ.い"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-5feb-5feb9069",
+          "word": "快適",
+          "parts": [
+            {
+              "kanji": "快",
+              "reading": "かい"
+            },
+            {
+              "kanji": "適",
+              "reading": "てき"
+            }
+          ],
+          "okurigana": "な",
+          "before": "",
+          "after": "な乗り物。"
+        },
+        {
+          "id": "5-5feb-5feb",
+          "word": "快",
+          "parts": [
+            {
+              "kanji": "快",
+              "reading": "こころよ"
+            }
+          ],
+          "okurigana": "く",
+          "before": "問題を",
+          "after": "解く。"
+        }
+      ]
+    },
+    {
+      "kanji": "性",
+      "grade": 5,
+      "on": [
+        "ショウ",
+        "セイ"
+      ],
+      "kun": [
+        "さが"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-6027-602780fd",
+          "word": "性能",
+          "parts": [
+            {
+              "kanji": "性",
+              "reading": "せい"
+            },
+            {
+              "kanji": "能",
+              "reading": "のう"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を保証する。"
+        }
+      ]
+    },
+    {
+      "kanji": "情",
+      "grade": 5,
+      "on": [
+        "ジョウ",
+        "セイ"
+      ],
+      "kun": [
+        "なさ.け"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-60c5-60c55831",
+          "word": "情報",
+          "parts": [
+            {
+              "kanji": "情",
+              "reading": "じょう"
+            },
+            {
+              "kanji": "報",
+              "reading": "ほう"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を集める。"
+        },
+        {
+          "id": "5-60c5-60c5",
+          "word": "情",
+          "parts": [
+            {
+              "kanji": "情",
+              "reading": "なさ"
+            }
+          ],
+          "okurigana": "け",
+          "before": "",
+          "after": "ないことになった。"
+        }
+      ]
+    },
+    {
+      "kanji": "態",
+      "grade": 5,
+      "on": [
+        "タイ"
+      ],
+      "kun": [
+        "わざ.と"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-614b-614b5ea6",
+          "word": "態度",
+          "parts": [
+            {
+              "kanji": "態",
+              "reading": "たい"
+            },
+            {
+              "kanji": "度",
+              "reading": "ど"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "が悪い。"
+        }
+      ]
+    },
+    {
+      "kanji": "慣",
+      "grade": 5,
+      "on": [
+        "カン"
+      ],
+      "kun": [
+        "な.らす",
+        "な.れる"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-6163-6163",
+          "word": "慣",
+          "parts": [
+            {
+              "kanji": "慣",
+              "reading": "な"
+            }
+          ],
+          "okurigana": "れる",
+          "before": "新しいクラスに",
+          "after": "。"
+        },
+        {
+          "id": "5-6163-61634f8b",
+          "word": "慣例",
+          "parts": [
+            {
+              "kanji": "慣",
+              "reading": "かん"
+            },
+            {
+              "kanji": "例",
+              "reading": "れい"
+            }
+          ],
+          "okurigana": "にしたがう",
+          "before": "",
+          "after": "にしたがう。"
+        }
+      ]
+    },
+    {
+      "kanji": "招",
+      "grade": 5,
+      "on": [
+        "ショウ"
+      ],
+      "kun": [
+        "まね.く"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-62db-62db5f85",
+          "word": "招待",
+          "parts": [
+            {
+              "kanji": "招",
+              "reading": "しょう"
+            },
+            {
+              "kanji": "待",
+              "reading": "たい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "パーティーに",
+          "after": "する。"
+        },
+        {
+          "id": "5-62db-62db",
+          "word": "招",
+          "parts": [
+            {
+              "kanji": "招",
+              "reading": "まね"
+            }
+          ],
+          "okurigana": "く",
+          "before": "友人を家へ",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "授",
+      "grade": 5,
+      "on": [
+        "ジュ"
+      ],
+      "kun": [
+        "さず.かる",
+        "さず.ける"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-6388-6388696d",
+          "word": "授業",
+          "parts": [
+            {
+              "kanji": "授",
+              "reading": "じゅ"
+            },
+            {
+              "kanji": "業",
+              "reading": "ぎょう"
+            }
+          ],
+          "okurigana": "",
+          "before": "算数の",
+          "after": "を受ける。"
+        }
+      ]
+    },
+    {
+      "kanji": "採",
+      "grade": 5,
+      "on": [
+        "サイ"
+      ],
+      "kun": [
+        "と.る"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-63a1-63a170b9",
+          "word": "採点",
+          "parts": [
+            {
+              "kanji": "採",
+              "reading": "さい"
+            },
+            {
+              "kanji": "点",
+              "reading": "てん"
+            }
+          ],
+          "okurigana": "する",
+          "before": "テストを",
+          "after": "する。"
+        },
+        {
+          "id": "5-63a1-63a1",
+          "word": "採",
+          "parts": [
+            {
+              "kanji": "採",
+              "reading": "と"
+            }
+          ],
+          "okurigana": "る",
+          "before": "標本を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "提",
+      "grade": 5,
+      "on": [
+        "ダイ",
+        "チョウ",
+        "テイ"
+      ],
+      "kun": [
+        "さ.げる"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-63d0-63d06848",
+          "word": "提案",
+          "parts": [
+            {
+              "kanji": "提",
+              "reading": "てい"
+            },
+            {
+              "kanji": "案",
+              "reading": "あん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を断る。"
+        }
+      ]
+    },
+    {
+      "kanji": "損",
+      "grade": 5,
+      "on": [
+        "ソン"
+      ],
+      "kun": [
+        "-そこ.なう",
+        "-そこ.ねる",
+        "そこ.なう",
+        "そこ.ねる",
+        "そこな.う"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-640d-7834640d",
+          "word": "破損",
+          "parts": [
+            {
+              "kanji": "破",
+              "reading": "は"
+            },
+            {
+              "kanji": "損",
+              "reading": "そん"
+            }
+          ],
+          "okurigana": "する",
+          "before": "ガラスが",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "支",
+      "grade": 5,
+      "on": [
+        "シ"
+      ],
+      "kun": [
+        "か.う",
+        "ささ.える",
+        "つか.える"
+      ],
+      "stroke_count": 4,
+      "vocabulary": [
+        {
+          "id": "5-652f-652f",
+          "word": "支",
+          "parts": [
+            {
+              "kanji": "支",
+              "reading": "ささ"
+            }
+          ],
+          "okurigana": "える",
+          "before": "枝を",
+          "after": "。"
+        },
+        {
+          "id": "5-652f-652f6301",
+          "word": "支持",
+          "parts": [
+            {
+              "kanji": "支",
+              "reading": "し"
+            },
+            {
+              "kanji": "持",
+              "reading": "じ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "彼の意見を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "政",
+      "grade": 5,
+      "on": [
+        "ショウ",
+        "セイ"
+      ],
+      "kun": [
+        "まつりごと",
+        "まん"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-653f-653f6cbb5bb6",
+          "word": "政治家",
+          "parts": [
+            {
+              "kanji": "政",
+              "reading": "せい"
+            },
+            {
+              "kanji": "治",
+              "reading": "じ"
+            },
+            {
+              "kanji": "家",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を目指す。"
+        }
+      ]
+    },
+    {
+      "kanji": "断",
+      "grade": 5,
+      "on": [
+        "ダン"
+      ],
+      "kun": [
+        "ことわ.る",
+        "さだ.める",
+        "た.つ"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-65ad-65ad",
+          "word": "断",
+          "parts": [
+            {
+              "kanji": "断",
+              "reading": "こと"
+            }
+          ],
+          "okurigana": "わる",
+          "before": "提案を",
+          "after": "。"
+        },
+        {
+          "id": "5-65ad-522465ad",
+          "word": "判断",
+          "parts": [
+            {
+              "kanji": "判",
+              "reading": "はん"
+            },
+            {
+              "kanji": "断",
+              "reading": "だん"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "を下す。"
+        }
+      ]
+    },
+    {
+      "kanji": "旧",
+      "grade": 5,
+      "on": [
+        "キュウ"
+      ],
+      "kun": [
+        "ふる.い",
+        "もと"
+      ],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-65e7-65e74f5c",
+          "word": "旧作",
+          "parts": [
+            {
+              "kanji": "旧",
+              "reading": "きゅう"
+            },
+            {
+              "kanji": "作",
+              "reading": "さく"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "は安く借りられます。"
+        },
+        {
+          "id": "5-65e7-65b05c45",
+          "word": "新居",
+          "parts": [
+            {
+              "kanji": "新",
+              "reading": "しん"
+            },
+            {
+              "kanji": "居",
+              "reading": "きょ"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "に引っこしする。"
+        }
+      ]
+    },
+    {
+      "kanji": "易",
+      "grade": 5,
+      "on": [
+        "イ",
+        "エキ"
+      ],
+      "kun": [
+        "やさ.しい",
+        "やす.い"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-6613-4ea46613",
+          "word": "交易",
+          "parts": [
+            {
+              "kanji": "交",
+              "reading": "こう"
+            },
+            {
+              "kanji": "易",
+              "reading": "えき"
+            }
+          ],
+          "okurigana": "する",
+          "before": "外国と",
+          "after": "する。"
+        },
+        {
+          "id": "5-6613-6613",
+          "word": "易",
+          "parts": [
+            {
+              "kanji": "易",
+              "reading": "やさ"
+            }
+          ],
+          "okurigana": "しい",
+          "before": "",
+          "after": "問題。"
+        },
+        {
+          "id": "5-6613-8cbf6613",
+          "word": "貿易",
+          "parts": [
+            {
+              "kanji": "貿",
+              "reading": "ぼう"
+            },
+            {
+              "kanji": "易",
+              "reading": "えき"
+            }
+          ],
+          "okurigana": "",
+          "before": "自由化。",
+          "after": "の自由化。"
+        }
+      ]
+    },
+    {
+      "kanji": "暴",
+      "grade": 5,
+      "on": [
+        "バク",
+        "ボウ"
+      ],
+      "kun": [
+        "あば.く",
+        "あば.れる"
+      ],
+      "stroke_count": 15,
+      "vocabulary": [
+        {
+          "id": "5-66b4-66b4",
+          "word": "暴",
+          "parts": [
+            {
+              "kanji": "暴",
+              "reading": "あば"
+            }
+          ],
+          "okurigana": "れる",
+          "before": "子どもが",
+          "after": "。"
+        },
+        {
+          "id": "5-66b4-66b498a896e8",
+          "word": "暴風雨",
+          "parts": [
+            {
+              "kanji": "暴",
+              "reading": "ぼう"
+            },
+            {
+              "kanji": "風",
+              "reading": "ふう"
+            },
+            {
+              "kanji": "雨",
+              "reading": "う"
+            }
+          ],
+          "okurigana": "",
+          "before": "台風による",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "条",
+      "grade": 5,
+      "on": [
+        "ジョウ",
+        "チョウ",
+        "デキ"
+      ],
+      "kun": [
+        "えだ",
+        "すじ"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-6761-67614f8b",
+          "word": "条例",
+          "parts": [
+            {
+              "kanji": "条",
+              "reading": "じょう"
+            },
+            {
+              "kanji": "例",
+              "reading": "れい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を制定する。"
+        }
+      ]
+    },
+    {
+      "kanji": "枝",
+      "grade": 5,
+      "on": [
+        "シ"
+      ],
+      "kun": [
+        "えだ"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-679d-679d",
+          "word": "枝",
+          "parts": [
+            {
+              "kanji": "枝",
+              "reading": "えだ"
+            }
+          ],
+          "okurigana": "",
+          "before": "木の",
+          "after": "を支える。"
+        }
+      ]
+    },
+    {
+      "kanji": "査",
+      "grade": 5,
+      "on": [
+        "サ"
+      ],
+      "kun": [],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-67fb-691c67fb",
+          "word": "検査",
+          "parts": [
+            {
+              "kanji": "検",
+              "reading": "けん"
+            },
+            {
+              "kanji": "査",
+              "reading": "さ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "の結果。"
+        },
+        {
+          "id": "5-67fb-8abf67fb",
+          "word": "調査",
+          "parts": [
+            {
+              "kanji": "調",
+              "reading": "ちょう"
+            },
+            {
+              "kanji": "査",
+              "reading": "さ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "原因を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "格",
+      "grade": 5,
+      "on": [
+        "カク",
+        "キャク",
+        "コウ",
+        "ゴウ"
+      ],
+      "kun": [],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-683c-5408683c",
+          "word": "合格",
+          "parts": [
+            {
+              "kanji": "合",
+              "reading": "ごう"
+            },
+            {
+              "kanji": "格",
+              "reading": "かく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "テストに",
+          "after": "する。"
+        },
+        {
+          "id": "5-683c-6027683c",
+          "word": "性格",
+          "parts": [
+            {
+              "kanji": "性",
+              "reading": "せい"
+            },
+            {
+              "kanji": "格",
+              "reading": "かく"
+            }
+          ],
+          "okurigana": "",
+          "before": "明るい",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "桜",
+      "grade": 5,
+      "on": [
+        "オウ",
+        "ヨウ"
+      ],
+      "kun": [
+        "さくら"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-685c-685c",
+          "word": "桜",
+          "parts": [
+            {
+              "kanji": "桜",
+              "reading": "さくら"
+            }
+          ],
+          "okurigana": "",
+          "before": "満開の",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "検",
+      "grade": 5,
+      "on": [
+        "ケン"
+      ],
+      "kun": [
+        "しら.べる"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-691c-691c67fb",
+          "word": "検査",
+          "parts": [
+            {
+              "kanji": "検",
+              "reading": "けん"
+            },
+            {
+              "kanji": "査",
+              "reading": "さ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "の結果。"
+        },
+        {
+          "id": "5-691c-70b9691c",
+          "word": "点検",
+          "parts": [
+            {
+              "kanji": "点",
+              "reading": "てん"
+            },
+            {
+              "kanji": "検",
+              "reading": "けん"
+            }
+          ],
+          "okurigana": "する",
+          "before": "自動車を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "構",
+      "grade": 5,
+      "on": [
+        "コウ"
+      ],
+      "kun": [
+        "かま.う",
+        "かま.える"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-69cb-69cb56f3",
+          "word": "構図",
+          "parts": [
+            {
+              "kanji": "構",
+              "reading": "こう"
+            },
+            {
+              "kanji": "図",
+              "reading": "ず"
+            }
+          ],
+          "okurigana": "",
+          "before": "この絵の",
+          "after": "はすばらしい。"
+        },
+        {
+          "id": "5-69cb-69cb",
+          "word": "構",
+          "parts": [
+            {
+              "kanji": "構",
+              "reading": "かま"
+            }
+          ],
+          "okurigana": "える",
+          "before": "店を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "武",
+      "grade": 5,
+      "on": [
+        "ブ",
+        "ム"
+      ],
+      "kun": [
+        "たけ",
+        "たけ.し"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-6b66-6b6658eb",
+          "word": "武士",
+          "parts": [
+            {
+              "kanji": "武",
+              "reading": "ぶ"
+            },
+            {
+              "kanji": "士",
+              "reading": "し"
+            }
+          ],
+          "okurigana": "",
+          "before": "江戸時代の",
+          "after": "。"
+        },
+        {
+          "id": "5-6b66-6b668005",
+          "word": "武者",
+          "parts": [
+            {
+              "kanji": "武",
+              "reading": "む"
+            },
+            {
+              "kanji": "者",
+              "reading": "しゃ"
+            }
+          ],
+          "okurigana": "",
+          "before": "戦いを前に",
+          "after": "ぶるいがする。"
+        }
+      ]
+    },
+    {
+      "kanji": "比",
+      "grade": 5,
+      "on": [
+        "ヒ"
+      ],
+      "kun": [
+        "くら.べる"
+      ],
+      "stroke_count": 4,
+      "vocabulary": [
+        {
+          "id": "5-6bd4-6bd4",
+          "word": "比",
+          "parts": [
+            {
+              "kanji": "比",
+              "reading": "くら"
+            }
+          ],
+          "okurigana": "べる",
+          "before": "大きさを",
+          "after": "。"
+        },
+        {
+          "id": "5-6bd4-6bd44f8b",
+          "word": "比例",
+          "parts": [
+            {
+              "kanji": "比",
+              "reading": "ひ"
+            },
+            {
+              "kanji": "例",
+              "reading": "れい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "大きさに",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "永",
+      "grade": 5,
+      "on": [
+        "エイ"
+      ],
+      "kun": [
+        "なが.い"
+      ],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-6c38-6c389060",
+          "word": "永遠",
+          "parts": [
+            {
+              "kanji": "永",
+              "reading": "えい"
+            },
+            {
+              "kanji": "遠",
+              "reading": "えん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "に続く。"
+        },
+        {
+          "id": "5-6c38-6c38",
+          "word": "永",
+          "parts": [
+            {
+              "kanji": "永",
+              "reading": "なが"
+            }
+          ],
+          "okurigana": "い",
+          "before": "",
+          "after": "ねむりにつく。"
+        }
+      ]
+    },
+    {
+      "kanji": "河",
+      "grade": 5,
+      "on": [
+        "カ"
+      ],
+      "kun": [
+        "かわ"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-6cb3-6cb353e3",
+          "word": "河口",
+          "parts": [
+            {
+              "kanji": "河",
+              "reading": "か"
+            },
+            {
+              "kanji": "口",
+              "reading": "こう"
+            }
+          ],
+          "okurigana": "",
+          "before": "川の",
+          "after": "。"
+        },
+        {
+          "id": "5-6cb3-6cb3",
+          "word": "河",
+          "parts": [
+            {
+              "kanji": "河",
+              "reading": "かわ"
+            }
+          ],
+          "okurigana": "",
+          "before": "私の",
+          "after": "の流れ。"
+        }
+      ]
+    },
+    {
+      "kanji": "液",
+      "grade": 5,
+      "on": [
+        "エキ"
+      ],
+      "kun": [],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-6db2-6db24f53",
+          "word": "液体",
+          "parts": [
+            {
+              "kanji": "液",
+              "reading": "えき"
+            },
+            {
+              "kanji": "体",
+              "reading": "たい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "をこぼす。"
+        },
+        {
+          "id": "5-6db2-88406db2",
+          "word": "血液",
+          "parts": [
+            {
+              "kanji": "血",
+              "reading": "けつ"
+            },
+            {
+              "kanji": "液",
+              "reading": "えき"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を調べる。"
+        }
+      ]
+    },
+    {
+      "kanji": "混",
+      "grade": 5,
+      "on": [
+        "コン"
+      ],
+      "kun": [
+        "-ま.じり",
+        "こ.む",
+        "ま.ざる",
+        "ま.じる",
+        "ま.ぜる"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-6df7-6df796d1",
+          "word": "混雑",
+          "parts": [
+            {
+              "kanji": "混",
+              "reading": "こん"
+            },
+            {
+              "kanji": "雑",
+              "reading": "ざつ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "道路が",
+          "after": "する。"
+        },
+        {
+          "id": "5-6df7-6df7",
+          "word": "混",
+          "parts": [
+            {
+              "kanji": "混",
+              "reading": "ま"
+            }
+          ],
+          "okurigana": "ぜる",
+          "before": "色を",
+          "after": "。"
+        },
+        {
+          "id": "5-6df7-6df7",
+          "word": "混",
+          "parts": [
+            {
+              "kanji": "混",
+              "reading": "ま"
+            }
+          ],
+          "okurigana": "ざる",
+          "before": "川の水が",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "減",
+      "grade": 5,
+      "on": [
+        "ゲン"
+      ],
+      "kun": [
+        "へ.らす",
+        "へ.る"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-6e1b-6e1b5c11",
+          "word": "減少",
+          "parts": [
+            {
+              "kanji": "減",
+              "reading": "げん"
+            },
+            {
+              "kanji": "少",
+              "reading": "しょう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "人口の",
+          "after": "する。"
+        },
+        {
+          "id": "5-6e1b-6e1b",
+          "word": "減",
+          "parts": [
+            {
+              "kanji": "減",
+              "reading": "へ"
+            }
+          ],
+          "okurigana": "る",
+          "before": "おなかが",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "測",
+      "grade": 5,
+      "on": [
+        "ソク"
+      ],
+      "kun": [
+        "はか.る"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-6e2c-6e2c5b9a",
+          "word": "測定",
+          "parts": [
+            {
+              "kanji": "測",
+              "reading": "そく"
+            },
+            {
+              "kanji": "定",
+              "reading": "てい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "容積を",
+          "after": "する。"
+        },
+        {
+          "id": "5-6e2c-6e2c",
+          "word": "測",
+          "parts": [
+            {
+              "kanji": "測",
+              "reading": "はか"
+            }
+          ],
+          "okurigana": "る",
+          "before": "車の速度を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "準",
+      "grade": 5,
+      "on": [
+        "ジュン"
+      ],
+      "kun": [
+        "じゅん.じる",
+        "じゅん.ずる",
+        "なぞら.える",
+        "のり",
+        "ひと.しい",
+        "みずもり"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-6e96-6e965099",
+          "word": "準備",
+          "parts": [
+            {
+              "kanji": "準",
+              "reading": "じゅん"
+            },
+            {
+              "kanji": "備",
+              "reading": "び"
+            }
+          ],
+          "okurigana": "する",
+          "before": "明日の",
+          "after": "をする。"
+        }
+      ]
+    },
+    {
+      "kanji": "演",
+      "grade": 5,
+      "on": [
+        "エン"
+      ],
+      "kun": [],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-6f14-6f146280",
+          "word": "演技",
+          "parts": [
+            {
+              "kanji": "演",
+              "reading": "えん"
+            },
+            {
+              "kanji": "技",
+              "reading": "ぎ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "オーバーにする役者。",
+          "after": "する。"
+        },
+        {
+          "id": "5-6f14-6f14594f",
+          "word": "演奏",
+          "parts": [
+            {
+              "kanji": "演",
+              "reading": "えん"
+            },
+            {
+              "kanji": "奏",
+              "reading": "そう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "ピアノを",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "潔",
+      "grade": 5,
+      "on": [
+        "ケツ"
+      ],
+      "kun": [
+        "いさぎよ.い"
+      ],
+      "stroke_count": 15,
+      "vocabulary": [
+        {
+          "id": "5-6f54-6e056f54",
+          "word": "清潔",
+          "parts": [
+            {
+              "kanji": "清",
+              "reading": "せい"
+            },
+            {
+              "kanji": "潔",
+              "reading": "けつ"
+            }
+          ],
+          "okurigana": "にしましょう",
+          "before": "手は",
+          "after": "にしましょう。"
+        }
+      ]
+    },
+    {
+      "kanji": "災",
+      "grade": 5,
+      "on": [
+        "サイ"
+      ],
+      "kun": [
+        "わざわ.い"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-707d-707d5bb3",
+          "word": "災害",
+          "parts": [
+            {
+              "kanji": "災",
+              "reading": "さい"
+            },
+            {
+              "kanji": "害",
+              "reading": "がい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "する。"
+        },
+        {
+          "id": "5-707d-5099",
+          "word": "備",
+          "parts": [
+            {
+              "kanji": "備",
+              "reading": "そな"
+            }
+          ],
+          "okurigana": "える",
+          "before": "災害に",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "燃",
+      "grade": 5,
+      "on": [
+        "ネン"
+      ],
+      "kun": [
+        "も.える",
+        "も.す",
+        "も.やす"
+      ],
+      "stroke_count": 16,
+      "vocabulary": [
+        {
+          "id": "5-71c3-71c3",
+          "word": "燃",
+          "parts": [
+            {
+              "kanji": "燃",
+              "reading": "も"
+            }
+          ],
+          "okurigana": "える",
+          "before": "紙が",
+          "after": "。"
+        },
+        {
+          "id": "5-71c3-71c3",
+          "word": "燃",
+          "parts": [
+            {
+              "kanji": "燃",
+              "reading": "も"
+            }
+          ],
+          "okurigana": "やす",
+          "before": "ねこに",
+          "after": "。"
+        },
+        {
+          "id": "5-71c3-71c36599",
+          "word": "燃料",
+          "parts": [
+            {
+              "kanji": "燃",
+              "reading": "ねん"
+            },
+            {
+              "kanji": "料",
+              "reading": "りょう"
+            }
+          ],
+          "okurigana": "",
+          "before": "自動車の",
+          "after": "を入れる。"
+        }
+      ]
+    },
+    {
+      "kanji": "版",
+      "grade": 5,
+      "on": [
+        "ハン"
+      ],
+      "kun": [],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-7248-7248753b",
+          "word": "版画",
+          "parts": [
+            {
+              "kanji": "版",
+              "reading": "はん"
+            },
+            {
+              "kanji": "画",
+              "reading": "が"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を刷る。"
+        }
+      ]
+    },
+    {
+      "kanji": "犯",
+      "grade": 5,
+      "on": [
+        "ハン",
+        "ボン"
+      ],
+      "kun": [
+        "おか.す"
+      ],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-72af-963272af",
+          "word": "防犯",
+          "parts": [
+            {
+              "kanji": "防",
+              "reading": "ぼう"
+            },
+            {
+              "kanji": "犯",
+              "reading": "はん"
+            }
+          ],
+          "okurigana": "",
+          "before": "町内会の",
+          "after": "運動。"
+        }
+      ]
+    },
+    {
+      "kanji": "状",
+      "grade": 5,
+      "on": [
+        "ジョウ"
+      ],
+      "kun": [],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-72b6-72b6614b",
+          "word": "状態",
+          "parts": [
+            {
+              "kanji": "状",
+              "reading": "じょう"
+            },
+            {
+              "kanji": "態",
+              "reading": "たい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を保つ。"
+        }
+      ]
+    },
+    {
+      "kanji": "独",
+      "grade": 5,
+      "on": [
+        "トク",
+        "ドク"
+      ],
+      "kun": [
+        "ひと.り"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-72ec-72ec7acb",
+          "word": "独立",
+          "parts": [
+            {
+              "kanji": "独",
+              "reading": "どく"
+            },
+            {
+              "kanji": "立",
+              "reading": "りつ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "大人になって",
+          "after": "する。"
+        },
+        {
+          "id": "5-72ec-72ec",
+          "word": "独",
+          "parts": [
+            {
+              "kanji": "独",
+              "reading": "ひと"
+            }
+          ],
+          "okurigana": "り",
+          "before": "",
+          "after": "ぼっち。"
+        }
+      ]
+    },
+    {
+      "kanji": "率",
+      "grade": 5,
+      "on": [
+        "シュツ",
+        "ソツ",
+        "リツ"
+      ],
+      "kun": [
+        "ひき.いる"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-7387-7387",
+          "word": "率",
+          "parts": [
+            {
+              "kanji": "率",
+              "reading": "ひき"
+            }
+          ],
+          "okurigana": "いて",
+          "before": "子どもたちを",
+          "after": "遠足です。"
+        },
+        {
+          "id": "5-7387-80fd73877684",
+          "word": "能率的",
+          "parts": [
+            {
+              "kanji": "能",
+              "reading": "のう"
+            },
+            {
+              "kanji": "率",
+              "reading": "りつ"
+            },
+            {
+              "kanji": "的",
+              "reading": "てき"
+            }
+          ],
+          "okurigana": "に勉強",
+          "before": "",
+          "after": "に勉強しよう。"
+        }
+      ]
+    },
+    {
+      "kanji": "現",
+      "grade": 5,
+      "on": [
+        "ゲン"
+      ],
+      "kun": [
+        "あらわ.す",
+        "あらわ.れる",
+        "うつ.つ",
+        "うつつ"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-73fe-73fe5b9f",
+          "word": "現実",
+          "parts": [
+            {
+              "kanji": "現",
+              "reading": "げん"
+            },
+            {
+              "kanji": "実",
+              "reading": "じつ"
+            }
+          ],
+          "okurigana": "",
+          "before": "がまんの限度から",
+          "after": "にげない。"
+        },
+        {
+          "id": "5-73fe-73fe",
+          "word": "現",
+          "parts": [
+            {
+              "kanji": "現",
+              "reading": "あらわ"
+            }
+          ],
+          "okurigana": "れる",
+          "before": "主役が",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "留",
+      "grade": 5,
+      "on": [
+        "リュウ",
+        "ル"
+      ],
+      "kun": [
+        "と.まる",
+        "と.める",
+        "とど.まる",
+        "とど.める",
+        "るうぶる"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-7559-7559",
+          "word": "留",
+          "parts": [
+            {
+              "kanji": "留",
+              "reading": "と"
+            }
+          ],
+          "okurigana": "める",
+          "before": "ボタンを",
+          "after": "。"
+        },
+        {
+          "id": "5-7559-75595b88756a",
+          "word": "留守番",
+          "parts": [
+            {
+              "kanji": "留",
+              "reading": "る"
+            },
+            {
+              "kanji": "守",
+              "reading": "す"
+            },
+            {
+              "kanji": "番",
+              "reading": "ばん"
+            }
+          ],
+          "okurigana": "をする",
+          "before": "",
+          "after": "をする。"
+        },
+        {
+          "id": "5-7559-75595b66",
+          "word": "留学",
+          "parts": [
+            {
+              "kanji": "留",
+              "reading": "りゅう"
+            },
+            {
+              "kanji": "学",
+              "reading": "がく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "外国に",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "略",
+      "grade": 5,
+      "on": [
+        "リャク"
+      ],
+      "kun": [
+        "おか.す",
+        "おさ.める",
+        "はか.る",
+        "はかりごと",
+        "はぶ.く",
+        "ほぼ"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-7565-7565",
+          "word": "略",
+          "parts": [
+            {
+              "kanji": "略",
+              "reading": "りゃく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "いちいちの説明は",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "破",
+      "grade": 5,
+      "on": [
+        "ハ"
+      ],
+      "kun": [
+        "やぶ.る",
+        "やぶ.れる",
+        "わ.れる"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-7834-7834",
+          "word": "破",
+          "parts": [
+            {
+              "kanji": "破",
+              "reading": "やぶ"
+            }
+          ],
+          "okurigana": "れる",
+          "before": "紙が",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "確",
+      "grade": 5,
+      "on": [
+        "カク",
+        "コウ"
+      ],
+      "kun": [
+        "たし.か",
+        "たし.かめる"
+      ],
+      "stroke_count": 15,
+      "vocabulary": [
+        {
+          "id": "5-78ba-78ba5b9f",
+          "word": "確実",
+          "parts": [
+            {
+              "kanji": "確",
+              "reading": "かく"
+            },
+            {
+              "kanji": "実",
+              "reading": "じつ"
+            }
+          ],
+          "okurigana": "な",
+          "before": "",
+          "after": "な作業。"
+        },
+        {
+          "id": "5-78ba-78ba",
+          "word": "確",
+          "parts": [
+            {
+              "kanji": "確",
+              "reading": "たし"
+            }
+          ],
+          "okurigana": "かめる",
+          "before": "方法を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "示",
+      "grade": 5,
+      "on": [
+        "シ",
+        "ジ"
+      ],
+      "kun": [
+        "しめ.す"
+      ],
+      "stroke_count": 5,
+      "vocabulary": [
+        {
+          "id": "5-793a-8868793a",
+          "word": "表示",
+          "parts": [
+            {
+              "kanji": "表",
+              "reading": "ひょう"
+            },
+            {
+              "kanji": "示",
+              "reading": "じ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "食品の原料を",
+          "after": "する。"
+        },
+        {
+          "id": "5-793a-793a",
+          "word": "示",
+          "parts": [
+            {
+              "kanji": "示",
+              "reading": "しめ"
+            }
+          ],
+          "okurigana": "す",
+          "before": "答えを",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "祖",
+      "grade": 5,
+      "on": [
+        "ソ"
+      ],
+      "kun": [],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-7956-795656fd",
+          "word": "祖国",
+          "parts": [
+            {
+              "kanji": "祖",
+              "reading": "そ"
+            },
+            {
+              "kanji": "国",
+              "reading": "こく"
+            }
+          ],
+          "okurigana": "",
+          "before": "遠い外国で",
+          "after": "をおもう。"
+        }
+      ]
+    },
+    {
+      "kanji": "禁",
+      "grade": 5,
+      "on": [
+        "キン"
+      ],
+      "kun": [],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-7981-79816b62",
+          "word": "禁止",
+          "parts": [
+            {
+              "kanji": "禁",
+              "reading": "きん"
+            },
+            {
+              "kanji": "止",
+              "reading": "し"
+            }
+          ],
+          "okurigana": "",
+          "before": "外出は",
+          "after": "です。"
+        },
+        {
+          "id": "5-7981-51657981",
+          "word": "入禁",
+          "parts": [
+            {
+              "kanji": "入",
+              "reading": "にゅう"
+            },
+            {
+              "kanji": "禁",
+              "reading": "きん"
+            }
+          ],
+          "okurigana": "",
+          "before": "立ち入り",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "移",
+      "grade": 5,
+      "on": [
+        "イ"
+      ],
+      "kun": [
+        "うつ.す",
+        "うつ.る"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-79fb-79fb52d5",
+          "word": "移動",
+          "parts": [
+            {
+              "kanji": "移",
+              "reading": "い"
+            },
+            {
+              "kanji": "動",
+              "reading": "どう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "教室へ",
+          "after": ""
+        },
+        {
+          "id": "5-79fb-79fb",
+          "word": "移",
+          "parts": [
+            {
+              "kanji": "移",
+              "reading": "うつ"
+            }
+          ],
+          "okurigana": "り",
+          "before": "季節の",
+          "after": "変わり。"
+        }
+      ]
+    },
+    {
+      "kanji": "程",
+      "grade": 5,
+      "on": [
+        "テイ"
+      ],
+      "kun": [
+        "-ほど",
+        "ほど"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-7a0b-65e57a0b",
+          "word": "日程",
+          "parts": [
+            {
+              "kanji": "日",
+              "reading": "にっ"
+            },
+            {
+              "kanji": "程",
+              "reading": "てい"
+            }
+          ],
+          "okurigana": "",
+          "before": "遠足の",
+          "after": "を決める。"
+        }
+      ]
+    },
+    {
+      "kanji": "税",
+      "grade": 5,
+      "on": [
+        "ゼイ"
+      ],
+      "kun": [],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-7a0e-7a0e91d1",
+          "word": "税金",
+          "parts": [
+            {
+              "kanji": "税",
+              "reading": "ぜい"
+            },
+            {
+              "kanji": "金",
+              "reading": "きん"
+            }
+          ],
+          "okurigana": "をおさめる",
+          "before": "",
+          "after": "をおさめる。"
+        },
+        {
+          "id": "5-7a0e-6d888cbb7a0e",
+          "word": "消費税",
+          "parts": [
+            {
+              "kanji": "消",
+              "reading": "しょう"
+            },
+            {
+              "kanji": "費",
+              "reading": "ひ"
+            },
+            {
+              "kanji": "税",
+              "reading": "ぜい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "をはらう。"
+        }
+      ]
+    },
+    {
+      "kanji": "築",
+      "grade": 5,
+      "on": [
+        "チク"
+      ],
+      "kun": [
+        "きず.く"
+      ],
+      "stroke_count": 16,
+      "vocabulary": [
+        {
+          "id": "5-7bc9-7bc9",
+          "word": "築",
+          "parts": [
+            {
+              "kanji": "築",
+              "reading": "きず"
+            }
+          ],
+          "okurigana": "く",
+          "before": "新しい未来を",
+          "after": "。"
+        },
+        {
+          "id": "5-7bc9-65b07bc9",
+          "word": "新築",
+          "parts": [
+            {
+              "kanji": "新",
+              "reading": "しん"
+            },
+            {
+              "kanji": "築",
+              "reading": "ちく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "家を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "精",
+      "grade": 5,
+      "on": [
+        "ショウ",
+        "セイ"
+      ],
+      "kun": [
+        "くわ.しい",
+        "しら.げる"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-7cbe-7cbe7b97",
+          "word": "精算",
+          "parts": [
+            {
+              "kanji": "精",
+              "reading": "せい"
+            },
+            {
+              "kanji": "算",
+              "reading": "さん"
+            }
+          ],
+          "okurigana": "する",
+          "before": "乗りこし料金を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "素",
+      "grade": 5,
+      "on": [
+        "ス",
+        "ソ"
+      ],
+      "kun": [
+        "もと"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-7d20-7d206750",
+          "word": "素材",
+          "parts": [
+            {
+              "kanji": "素",
+              "reading": "そ"
+            },
+            {
+              "kanji": "材",
+              "reading": "ざい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を生かす。"
+        }
+      ]
+    },
+    {
+      "kanji": "経",
+      "grade": 5,
+      "on": [
+        "キョウ",
+        "キン",
+        "ケイ"
+      ],
+      "kun": [
+        "た.つ",
+        "たていと",
+        "のり",
+        "はか.る",
+        "へ.る"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-7d4c-7d4c904e",
+          "word": "経過",
+          "parts": [
+            {
+              "kanji": "経",
+              "reading": "けい"
+            },
+            {
+              "kanji": "過",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "を報告する。"
+        },
+        {
+          "id": "5-7d4c-7d4c",
+          "word": "経",
+          "parts": [
+            {
+              "kanji": "経",
+              "reading": "へ"
+            }
+          ],
+          "okurigana": "て",
+          "before": "静岡を",
+          "after": "名古屋へ行く。"
+        }
+      ]
+    },
+    {
+      "kanji": "統",
+      "grade": 5,
+      "on": [
+        "トウ"
+      ],
+      "kun": [
+        "す.べる",
+        "ほび.る"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-7d71-4f1d7d71",
+          "word": "伝統",
+          "parts": [
+            {
+              "kanji": "伝",
+              "reading": "でん"
+            },
+            {
+              "kanji": "統",
+              "reading": "とう"
+            }
+          ],
+          "okurigana": "",
+          "before": "学校の",
+          "after": "を守る。"
+        }
+      ]
+    },
+    {
+      "kanji": "絶",
+      "grade": 5,
+      "on": [
+        "ゼツ"
+      ],
+      "kun": [
+        "た.える",
+        "た.つ",
+        "た.やす"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-7d76-6c177d76",
+          "word": "気絶",
+          "parts": [
+            {
+              "kanji": "気",
+              "reading": "き"
+            },
+            {
+              "kanji": "絶",
+              "reading": "ぜつ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "ショックのあまり",
+          "after": "する。"
+        },
+        {
+          "id": "5-7d76-7d76",
+          "word": "絶",
+          "parts": [
+            {
+              "kanji": "絶",
+              "reading": "た"
+            }
+          ],
+          "okurigana": "える",
+          "before": "子孫が",
+          "after": "。"
+        },
+        {
+          "id": "5-7d76-7d76",
+          "word": "絶",
+          "parts": [
+            {
+              "kanji": "絶",
+              "reading": "た"
+            }
+          ],
+          "okurigana": "やす",
+          "before": "子孫を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "綿",
+      "grade": 5,
+      "on": [
+        "メン"
+      ],
+      "kun": [
+        "わた"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-7dbf-7dbf6bdb",
+          "word": "綿毛",
+          "parts": [
+            {
+              "kanji": "綿",
+              "reading": "わた"
+            },
+            {
+              "kanji": "毛",
+              "reading": "げ"
+            }
+          ],
+          "okurigana": "",
+          "before": "たんぽぽの",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "総",
+      "grade": 5,
+      "on": [
+        "ソウ"
+      ],
+      "kun": [
+        "す.べて",
+        "すべ.て",
+        "ふさ"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-7dcf-7dcf7406",
+          "word": "総理",
+          "parts": [
+            {
+              "kanji": "総",
+              "reading": "そう"
+            },
+            {
+              "kanji": "理",
+              "reading": "り"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "の判断。"
+        }
+      ]
+    },
+    {
+      "kanji": "績",
+      "grade": 5,
+      "on": [
+        "セキ"
+      ],
+      "kun": [],
+      "stroke_count": 17,
+      "vocabulary": [
+        {
+          "id": "5-7e3e-62107e3e",
+          "word": "成績",
+          "parts": [
+            {
+              "kanji": "成",
+              "reading": "せい"
+            },
+            {
+              "kanji": "績",
+              "reading": "せき"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "が上がる。"
+        }
+      ]
+    },
+    {
+      "kanji": "織",
+      "grade": 5,
+      "on": [
+        "シキ",
+        "ショク"
+      ],
+      "kun": [
+        "-お.り",
+        "-おり",
+        "お.り",
+        "お.る",
+        "おり"
+      ],
+      "stroke_count": 18,
+      "vocabulary": [
+        {
+          "id": "5-7e54-7d447e54",
+          "word": "組織",
+          "parts": [
+            {
+              "kanji": "組",
+              "reading": "そ"
+            },
+            {
+              "kanji": "織",
+              "reading": "しき"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を設立する。"
+        },
+        {
+          "id": "5-7e54-7e54",
+          "word": "織",
+          "parts": [
+            {
+              "kanji": "織",
+              "reading": "お"
+            }
+          ],
+          "okurigana": "る",
+          "before": "布を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "義",
+      "grade": 5,
+      "on": [
+        "ギ"
+      ],
+      "kun": [],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-7fa9-7fa952d9",
+          "word": "義務",
+          "parts": [
+            {
+              "kanji": "義",
+              "reading": "ぎ"
+            },
+            {
+              "kanji": "務",
+              "reading": "む"
+            }
+          ],
+          "okurigana": "を果たす",
+          "before": "",
+          "after": "を果たす。"
+        },
+        {
+          "id": "5-7fa9-7fa9",
+          "word": "義",
+          "parts": [
+            {
+              "kanji": "義",
+              "reading": "ぎ"
+            }
+          ],
+          "okurigana": "",
+          "before": "正",
+          "after": "のために戦う。"
+        }
+      ]
+    },
+    {
+      "kanji": "耕",
+      "grade": 5,
+      "on": [
+        "コウ"
+      ],
+      "kun": [
+        "たがや.す"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-8015-80154f5c",
+          "word": "耕作",
+          "parts": [
+            {
+              "kanji": "耕",
+              "reading": "こう"
+            },
+            {
+              "kanji": "作",
+              "reading": "さく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "農地を",
+          "after": "する。"
+        },
+        {
+          "id": "5-8015-8015",
+          "word": "耕",
+          "parts": [
+            {
+              "kanji": "耕",
+              "reading": "たがや"
+            }
+          ],
+          "okurigana": "す",
+          "before": "畑を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "職",
+      "grade": 5,
+      "on": [
+        "ショク",
+        "ソク"
+      ],
+      "kun": [],
+      "stroke_count": 18,
+      "vocabulary": [
+        {
+          "id": "5-8077-807754e15ba4",
+          "word": "職員室",
+          "parts": [
+            {
+              "kanji": "職",
+              "reading": "しょく"
+            },
+            {
+              "kanji": "員",
+              "reading": "いん"
+            },
+            {
+              "kanji": "室",
+              "reading": "しつ"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "によばれる。"
+        }
+      ]
+    },
+    {
+      "kanji": "肥",
+      "grade": 5,
+      "on": [
+        "ヒ"
+      ],
+      "kun": [
+        "こ.える",
+        "こ.やし",
+        "こ.やす",
+        "こえ",
+        "ふと.る"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-80a5-80a56e80",
+          "word": "肥満",
+          "parts": [
+            {
+              "kanji": "肥",
+              "reading": "ひ"
+            },
+            {
+              "kanji": "満",
+              "reading": "まん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "は健康に悪い。"
+        },
+        {
+          "id": "5-80a5-80a5",
+          "word": "肥",
+          "parts": [
+            {
+              "kanji": "肥",
+              "reading": "こ"
+            }
+          ],
+          "okurigana": "える",
+          "before": "まるまると",
+          "after": "犬。"
+        },
+        {
+          "id": "5-80a5-80a5",
+          "word": "肥",
+          "parts": [
+            {
+              "kanji": "肥",
+              "reading": "こえ"
+            }
+          ],
+          "okurigana": "",
+          "before": "畑に",
+          "after": "をまく。"
+        }
+      ]
+    },
+    {
+      "kanji": "能",
+      "grade": 5,
+      "on": [
+        "ノウ"
+      ],
+      "kun": [
+        "あた.う",
+        "よ.く"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-80fd-602780fd",
+          "word": "性能",
+          "parts": [
+            {
+              "kanji": "性",
+              "reading": "せい"
+            },
+            {
+              "kanji": "能",
+              "reading": "のう"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を保証する。"
+        }
+      ]
+    },
+    {
+      "kanji": "舎",
+      "grade": 5,
+      "on": [
+        "シャ",
+        "セキ"
+      ],
+      "kun": [
+        "やど.る"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-820e-6821820e",
+          "word": "校舎",
+          "parts": [
+            {
+              "kanji": "校",
+              "reading": "こう"
+            },
+            {
+              "kanji": "舎",
+              "reading": "しゃ"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を建て直す。"
+        }
+      ]
+    },
+    {
+      "kanji": "衛",
+      "grade": 5,
+      "on": [
+        "エ",
+        "エイ"
+      ],
+      "kun": [],
+      "stroke_count": 16,
+      "vocabulary": [
+        {
+          "id": "5-885b-4eba5de5885b661f",
+          "word": "人工衛星",
+          "parts": [
+            {
+              "kanji": "人",
+              "reading": "じん"
+            },
+            {
+              "kanji": "工",
+              "reading": "こう"
+            },
+            {
+              "kanji": "衛",
+              "reading": "えい"
+            },
+            {
+              "kanji": "星",
+              "reading": "せい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "。"
+        },
+        {
+          "id": "5-885b-81ea885b",
+          "word": "自衛",
+          "parts": [
+            {
+              "kanji": "自",
+              "reading": "じ"
+            },
+            {
+              "kanji": "衛",
+              "reading": "えい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "製",
+      "grade": 5,
+      "on": [
+        "セイ"
+      ],
+      "kun": [],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-88fd-88fd9020",
+          "word": "製造",
+          "parts": [
+            {
+              "kanji": "製",
+              "reading": "せい"
+            },
+            {
+              "kanji": "造",
+              "reading": "ぞう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "おかしを",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "複",
+      "grade": 5,
+      "on": [
+        "フク"
+      ],
+      "kun": [],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-8907-890788fd",
+          "word": "複製",
+          "parts": [
+            {
+              "kanji": "複",
+              "reading": "ふく"
+            },
+            {
+              "kanji": "製",
+              "reading": "せい"
+            }
+          ],
+          "okurigana": "する",
+          "before": "絵画を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "規",
+      "grade": 5,
+      "on": [
+        "キ"
+      ],
+      "kun": [],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-898f-898f5247",
+          "word": "規則",
+          "parts": [
+            {
+              "kanji": "規",
+              "reading": "き"
+            },
+            {
+              "kanji": "則",
+              "reading": "そく"
+            }
+          ],
+          "okurigana": "を守ろう",
+          "before": "",
+          "after": "を守ろう。"
+        },
+        {
+          "id": "5-898f-898f5b9a",
+          "word": "規定",
+          "parts": [
+            {
+              "kanji": "規",
+              "reading": "き"
+            },
+            {
+              "kanji": "定",
+              "reading": "てい"
+            }
+          ],
+          "okurigana": "",
+          "before": "に合った",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "解",
+      "grade": 5,
+      "on": [
+        "カイ",
+        "ゲ"
+      ],
+      "kun": [
+        "さと.る",
+        "と.かす",
+        "と.く",
+        "と.ける",
+        "ほど.く",
+        "ほど.ける",
+        "わか.る"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-89e3-89e36c7a",
+          "word": "解決",
+          "parts": [
+            {
+              "kanji": "解",
+              "reading": "かい"
+            },
+            {
+              "kanji": "決",
+              "reading": "けつ"
+            }
+          ],
+          "okurigana": "した",
+          "before": "問題は",
+          "after": "した。"
+        },
+        {
+          "id": "5-89e3-89e3",
+          "word": "解",
+          "parts": [
+            {
+              "kanji": "解",
+              "reading": "と"
+            }
+          ],
+          "okurigana": "く",
+          "before": "問題を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "設",
+      "grade": 5,
+      "on": [
+        "セツ"
+      ],
+      "kun": [
+        "もう.ける"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-8a2d-8a2d7acb",
+          "word": "設立",
+          "parts": [
+            {
+              "kanji": "設",
+              "reading": "せつ"
+            },
+            {
+              "kanji": "立",
+              "reading": "りつ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "組織を",
+          "after": "する。"
+        },
+        {
+          "id": "5-8a2d-8a2d",
+          "word": "設",
+          "parts": [
+            {
+              "kanji": "設",
+              "reading": "もう"
+            }
+          ],
+          "okurigana": "ける",
+          "before": "規則を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "許",
+      "grade": 5,
+      "on": [
+        "キョ"
+      ],
+      "kun": [
+        "もと",
+        "ゆる.す"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-8a31-8a31",
+          "word": "許",
+          "parts": [
+            {
+              "kanji": "許",
+              "reading": "ゆる"
+            }
+          ],
+          "okurigana": "す",
+          "before": "まちがいを",
+          "after": "。"
+        },
+        {
+          "id": "5-8a31-514d8a318a3c",
+          "word": "免許証",
+          "parts": [
+            {
+              "kanji": "免",
+              "reading": "めん"
+            },
+            {
+              "kanji": "許",
+              "reading": "きょ"
+            },
+            {
+              "kanji": "証",
+              "reading": "しょう"
+            }
+          ],
+          "okurigana": "",
+          "before": "車の",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "証",
+      "grade": 5,
+      "on": [
+        "ショウ"
+      ],
+      "kun": [
+        "あかし"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-8a3c-4fdd8a3c",
+          "word": "保証",
+          "parts": [
+            {
+              "kanji": "保",
+              "reading": "ほ"
+            },
+            {
+              "kanji": "証",
+              "reading": "しょう"
+            }
+          ],
+          "okurigana": "する",
+          "before": "性能を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "評",
+      "grade": 5,
+      "on": [
+        "ヒョウ"
+      ],
+      "kun": [],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-8a55-8a555224",
+          "word": "評判",
+          "parts": [
+            {
+              "kanji": "評",
+              "reading": "ひょう"
+            },
+            {
+              "kanji": "判",
+              "reading": "ばん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "の良いお店。"
+        }
+      ]
+    },
+    {
+      "kanji": "謝",
+      "grade": 5,
+      "on": [
+        "シャ"
+      ],
+      "kun": [
+        "あやま.る"
+      ],
+      "stroke_count": 17,
+      "vocabulary": [
+        {
+          "id": "5-8b1d-611f8b1d",
+          "word": "感謝",
+          "parts": [
+            {
+              "kanji": "感",
+              "reading": "かん"
+            },
+            {
+              "kanji": "謝",
+              "reading": "しゃ"
+            }
+          ],
+          "okurigana": "する",
+          "before": "両親に",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "識",
+      "grade": 5,
+      "on": [
+        "シキ"
+      ],
+      "kun": [
+        "し.る",
+        "しる.す"
+      ],
+      "stroke_count": 19,
+      "vocabulary": [
+        {
+          "id": "5-8b58-77e58b58",
+          "word": "知識",
+          "parts": [
+            {
+              "kanji": "知",
+              "reading": "ち"
+            },
+            {
+              "kanji": "識",
+              "reading": "しき"
+            }
+          ],
+          "okurigana": "",
+          "before": "学問の",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "護",
+      "grade": 5,
+      "on": [
+        "ゴ"
+      ],
+      "kun": [
+        "まも.る"
+      ],
+      "stroke_count": 20,
+      "vocabulary": [
+        {
+          "id": "5-8b77-4fdd8b77",
+          "word": "保護",
+          "parts": [
+            {
+              "kanji": "保",
+              "reading": "ほ"
+            },
+            {
+              "kanji": "護",
+              "reading": "ご"
+            }
+          ],
+          "okurigana": "する",
+          "before": "動物を",
+          "after": "する。"
+        }
+      ]
+    },
+    {
+      "kanji": "豊",
+      "grade": 5,
+      "on": [
+        "ブ",
+        "ホウ"
+      ],
+      "kun": [
+        "とよ",
+        "ゆた.か"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-8c4a-8c4a4f5c",
+          "word": "豊作",
+          "parts": [
+            {
+              "kanji": "豊",
+              "reading": "ほう"
+            },
+            {
+              "kanji": "作",
+              "reading": "さく"
+            }
+          ],
+          "okurigana": "",
+          "before": "今年は米が",
+          "after": "だ。"
+        },
+        {
+          "id": "5-8c4a-8c4a",
+          "word": "豊",
+          "parts": [
+            {
+              "kanji": "豊",
+              "reading": "ゆた"
+            }
+          ],
+          "okurigana": "か",
+          "before": "",
+          "after": "な海の幸。"
+        }
+      ]
+    },
+    {
+      "kanji": "財",
+      "grade": 5,
+      "on": [
+        "サイ",
+        "ザイ",
+        "ゾク"
+      ],
+      "kun": [
+        "たから"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-8ca1-8ca17523",
+          "word": "財産",
+          "parts": [
+            {
+              "kanji": "財",
+              "reading": "ざい"
+            },
+            {
+              "kanji": "産",
+              "reading": "さん"
+            }
+          ],
+          "okurigana": "",
+          "before": "火事で",
+          "after": "をうしなう。"
+        }
+      ]
+    },
+    {
+      "kanji": "貧",
+      "grade": 5,
+      "on": [
+        "ヒン",
+        "ビン"
+      ],
+      "kun": [
+        "まず.しい"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-8ca7-8ca7",
+          "word": "貧",
+          "parts": [
+            {
+              "kanji": "貧",
+              "reading": "まず"
+            }
+          ],
+          "okurigana": "しい",
+          "before": "",
+          "after": "くらし。"
+        }
+      ]
+    },
+    {
+      "kanji": "責",
+      "grade": 5,
+      "on": [
+        "セキ"
+      ],
+      "kun": [
+        "せ.める"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-8cac-8cac4efb",
+          "word": "責任",
+          "parts": [
+            {
+              "kanji": "責",
+              "reading": "せき"
+            },
+            {
+              "kanji": "任",
+              "reading": "にん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "をもつ。"
+        },
+        {
+          "id": "5-8cac-8cac",
+          "word": "責",
+          "parts": [
+            {
+              "kanji": "責",
+              "reading": "せ"
+            }
+          ],
+          "okurigana": "める",
+          "before": "ミスを",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "貸",
+      "grade": 5,
+      "on": [
+        "タイ"
+      ],
+      "kun": [
+        "か.し-",
+        "か.す",
+        "かし-"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-8cb8-8cb8",
+          "word": "貸",
+          "parts": [
+            {
+              "kanji": "貸",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "す",
+          "before": "お金を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "貿",
+      "grade": 5,
+      "on": [
+        "ボウ"
+      ],
+      "kun": [],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-8cbf-8cbf6613",
+          "word": "貿易",
+          "parts": [
+            {
+              "kanji": "貿",
+              "reading": "ぼう"
+            },
+            {
+              "kanji": "易",
+              "reading": "えき"
+            }
+          ],
+          "okurigana": "",
+          "before": "本日の",
+          "after": "業務は終わりました。"
+        }
+      ]
+    },
+    {
+      "kanji": "資",
+      "grade": 5,
+      "on": [
+        "シ"
+      ],
+      "kun": [],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-8cc7-8cc76599",
+          "word": "資料",
+          "parts": [
+            {
+              "kanji": "資",
+              "reading": "し"
+            },
+            {
+              "kanji": "料",
+              "reading": "りょう"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を集める。"
+        }
+      ]
+    },
+    {
+      "kanji": "賛",
+      "grade": 5,
+      "on": [
+        "サン"
+      ],
+      "kun": [
+        "たす.ける",
+        "たた.える"
+      ],
+      "stroke_count": 15,
+      "vocabulary": [
+        {
+          "id": "5-8cdb-8cdb6210",
+          "word": "賛成",
+          "parts": [
+            {
+              "kanji": "賛",
+              "reading": "さん"
+            },
+            {
+              "kanji": "成",
+              "reading": "せい"
+            }
+          ],
+          "okurigana": "",
+          "before": "彼の意見に",
+          "after": "です。"
+        }
+      ]
+    },
+    {
+      "kanji": "質",
+      "grade": 5,
+      "on": [
+        "シチ",
+        "シツ",
+        "チ"
+      ],
+      "kun": [
+        "ただ.す",
+        "たち",
+        "もと",
+        "わりふ"
+      ],
+      "stroke_count": 15,
+      "vocabulary": [
+        {
+          "id": "5-8cea-8cea554f",
+          "word": "質問",
+          "parts": [
+            {
+              "kanji": "質",
+              "reading": "しつ"
+            },
+            {
+              "kanji": "問",
+              "reading": "もん"
+            }
+          ],
+          "okurigana": "に答える",
+          "before": "先生の",
+          "after": "に答える。"
+        },
+        {
+          "id": "5-8cea-602780fd",
+          "word": "性能",
+          "parts": [
+            {
+              "kanji": "性",
+              "reading": "せい"
+            },
+            {
+              "kanji": "能",
+              "reading": "のう"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を保証する。"
+        }
+      ]
+    },
+    {
+      "kanji": "述",
+      "grade": 5,
+      "on": [
+        "ジュツ"
+      ],
+      "kun": [
+        "の.べる"
+      ],
+      "stroke_count": 8,
+      "vocabulary": [
+        {
+          "id": "5-8ff0-8ff0",
+          "word": "述",
+          "parts": [
+            {
+              "kanji": "述",
+              "reading": "の"
+            }
+          ],
+          "okurigana": "べる",
+          "before": "意見を",
+          "after": "。"
+        },
+        {
+          "id": "5-8ff0-8ff08a9e",
+          "word": "述語",
+          "parts": [
+            {
+              "kanji": "述",
+              "reading": "じゅつ"
+            },
+            {
+              "kanji": "語",
+              "reading": "ご"
+            }
+          ],
+          "okurigana": "",
+          "before": "主語と",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "迷",
+      "grade": 5,
+      "on": [
+        "メイ"
+      ],
+      "kun": [
+        "まよ.う"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-8ff7-8ff7",
+          "word": "迷",
+          "parts": [
+            {
+              "kanji": "迷",
+              "reading": "まよ"
+            }
+          ],
+          "okurigana": "う",
+          "before": "道に",
+          "after": "。"
+        },
+        {
+          "id": "5-8ff7-8ff75b50",
+          "word": "迷子",
+          "parts": [
+            {
+              "kanji": "迷",
+              "reading": "まい"
+            },
+            {
+              "kanji": "子",
+              "reading": "ご"
+            }
+          ],
+          "okurigana": "",
+          "before": "妹が",
+          "after": "になった。"
+        }
+      ]
+    },
+    {
+      "kanji": "退",
+      "grade": 5,
+      "on": [
+        "タイ"
+      ],
+      "kun": [
+        "しりぞ.く",
+        "しりぞ.ける",
+        "ど.く",
+        "の.く",
+        "の.ける",
+        "ひ.く"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-9000-614b5ea6",
+          "word": "態度",
+          "parts": [
+            {
+              "kanji": "態",
+              "reading": "たい"
+            },
+            {
+              "kanji": "度",
+              "reading": "ど"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "が悪い。"
+        }
+      ]
+    },
+    {
+      "kanji": "逆",
+      "grade": 5,
+      "on": [
+        "ギャク",
+        "ゲキ"
+      ],
+      "kun": [
+        "さか",
+        "さか.さ",
+        "さか.らう"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-9006-90068ee2",
+          "word": "逆転",
+          "parts": [
+            {
+              "kanji": "逆",
+              "reading": "ぎゃく"
+            },
+            {
+              "kanji": "転",
+              "reading": "てん"
+            }
+          ],
+          "okurigana": "する",
+          "before": "九回うらに",
+          "after": "する。"
+        },
+        {
+          "id": "5-9006-9006",
+          "word": "逆",
+          "parts": [
+            {
+              "kanji": "逆",
+              "reading": "さか"
+            }
+          ],
+          "okurigana": "らう",
+          "before": "流れに",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "造",
+      "grade": 5,
+      "on": [
+        "ゾウ"
+      ],
+      "kun": [
+        "-づく.り",
+        "つく.り",
+        "つく.る"
+      ],
+      "stroke_count": 10,
+      "vocabulary": [
+        {
+          "id": "5-9020-9020",
+          "word": "造",
+          "parts": [
+            {
+              "kanji": "造",
+              "reading": "つく"
+            }
+          ],
+          "okurigana": "る",
+          "before": "船を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "過",
+      "grade": 5,
+      "on": [
+        "カ"
+      ],
+      "kun": [
+        "あやま.ち",
+        "あやま.つ",
+        "す.ぎる",
+        "す.ごす",
+        "よ.ぎる",
+        "よぎ.る"
+      ],
+      "stroke_count": 12,
+      "vocabulary": [
+        {
+          "id": "5-904e-904e",
+          "word": "過",
+          "parts": [
+            {
+              "kanji": "過",
+              "reading": "す"
+            }
+          ],
+          "okurigana": "ぎる",
+          "before": "",
+          "after": "問題。"
+        },
+        {
+          "id": "5-904e-904e5931",
+          "word": "過失",
+          "parts": [
+            {
+              "kanji": "過",
+              "reading": "か"
+            },
+            {
+              "kanji": "失",
+              "reading": "しつ"
+            }
+          ],
+          "okurigana": "",
+          "before": "私の",
+          "after": "です。"
+        },
+        {
+          "id": "5-904e-7d4c904e",
+          "word": "経過",
+          "parts": [
+            {
+              "kanji": "経",
+              "reading": "けい"
+            },
+            {
+              "kanji": "過",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "する",
+          "before": "",
+          "after": "を報告する。"
+        }
+      ]
+    },
+    {
+      "kanji": "適",
+      "grade": 5,
+      "on": [
+        "テキ"
+      ],
+      "kun": [
+        "かな.う"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-9069-5feb9069",
+          "word": "快適",
+          "parts": [
+            {
+              "kanji": "快",
+              "reading": "かい"
+            },
+            {
+              "kanji": "適",
+              "reading": "てき"
+            }
+          ],
+          "okurigana": "な",
+          "before": "",
+          "after": "な乗り物。"
+        }
+      ]
+    },
+    {
+      "kanji": "酸",
+      "grade": 5,
+      "on": [
+        "サン"
+      ],
+      "kun": [
+        "す.い"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-9178-91787d20",
+          "word": "酸素",
+          "parts": [
+            {
+              "kanji": "酸",
+              "reading": "さん"
+            },
+            {
+              "kanji": "素",
+              "reading": "そ"
+            }
+          ],
+          "okurigana": "",
+          "before": "空気中の",
+          "after": "です。"
+        }
+      ]
+    },
+    {
+      "kanji": "鉱",
+      "grade": 5,
+      "on": [
+        "コウ"
+      ],
+      "kun": [
+        "あらがね"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-9271-92715c71",
+          "word": "鉱山",
+          "parts": [
+            {
+              "kanji": "鉱",
+              "reading": "こう"
+            },
+            {
+              "kanji": "山",
+              "reading": "ざん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "で働く。"
+        }
+      ]
+    },
+    {
+      "kanji": "銅",
+      "grade": 5,
+      "on": [
+        "ドウ"
+      ],
+      "kun": [
+        "あかがね"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-9285-9285",
+          "word": "銅",
+          "parts": [
+            {
+              "kanji": "銅",
+              "reading": "どう"
+            }
+          ],
+          "okurigana": "",
+          "before": "オリンピックの",
+          "after": "メダル。"
+        }
+      ]
+    },
+    {
+      "kanji": "防",
+      "grade": 5,
+      "on": [
+        "ボウ"
+      ],
+      "kun": [
+        "ふせ.ぐ"
+      ],
+      "stroke_count": 7,
+      "vocabulary": [
+        {
+          "id": "5-9632-9632",
+          "word": "防",
+          "parts": [
+            {
+              "kanji": "防",
+              "reading": "ふせ"
+            }
+          ],
+          "okurigana": "ぐ",
+          "before": "火事を",
+          "after": "。"
+        }
+      ]
+    },
+    {
+      "kanji": "限",
+      "grade": 5,
+      "on": [
+        "ゲン"
+      ],
+      "kun": [
+        "-かぎ.り",
+        "かぎ.り",
+        "かぎ.る"
+      ],
+      "stroke_count": 9,
+      "vocabulary": [
+        {
+          "id": "5-9650-96505ea6",
+          "word": "限度",
+          "parts": [
+            {
+              "kanji": "限",
+              "reading": "げん"
+            },
+            {
+              "kanji": "度",
+              "reading": "ど"
+            }
+          ],
+          "okurigana": "",
+          "before": "がまんの",
+          "after": "。"
+        },
+        {
+          "id": "5-9650-9650",
+          "word": "限",
+          "parts": [
+            {
+              "kanji": "限",
+              "reading": "かぎ"
+            }
+          ],
+          "okurigana": "り",
+          "before": "数に",
+          "after": "はありません。"
+        }
+      ]
+    },
+    {
+      "kanji": "険",
+      "grade": 5,
+      "on": [
+        "ケン"
+      ],
+      "kun": [
+        "けわ.しい"
+      ],
+      "stroke_count": 11,
+      "vocabulary": [
+        {
+          "id": "5-967a-4fdd967a",
+          "word": "保険",
+          "parts": [
+            {
+              "kanji": "保",
+              "reading": "ほ"
+            },
+            {
+              "kanji": "険",
+              "reading": "けん"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "に入る。"
+        },
+        {
+          "id": "5-967a-967a",
+          "word": "険",
+          "parts": [
+            {
+              "kanji": "険",
+              "reading": "けわ"
+            }
+          ],
+          "okurigana": "しい",
+          "before": "",
+          "after": "山を登る。"
+        }
+      ]
+    },
+    {
+      "kanji": "際",
+      "grade": 5,
+      "on": [
+        "サイ"
+      ],
+      "kun": [
+        "-ぎわ",
+        "きわ"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-969b-56fd969b7684",
+          "word": "国際的",
+          "parts": [
+            {
+              "kanji": "国",
+              "reading": "こく"
+            },
+            {
+              "kanji": "際",
+              "reading": "さい"
+            },
+            {
+              "kanji": "的",
+              "reading": "てき"
+            }
+          ],
+          "okurigana": "な",
+          "before": "",
+          "after": "な人気者。"
+        }
+      ]
+    },
+    {
+      "kanji": "雑",
+      "grade": 5,
+      "on": [
+        "ザツ",
+        "ゾウ"
+      ],
+      "kun": [
+        "まじ.える",
+        "まじ.る"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-96d1-96d18a8c",
+          "word": "雑誌",
+          "parts": [
+            {
+              "kanji": "雑",
+              "reading": "ざっ"
+            },
+            {
+              "kanji": "誌",
+              "reading": "し"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を刊行する。"
+        },
+        {
+          "id": "5-96d1-96d167286797",
+          "word": "雑木林",
+          "parts": [
+            {
+              "kanji": "雑",
+              "reading": "ぞう"
+            },
+            {
+              "kanji": "木",
+              "reading": "き"
+            },
+            {
+              "kanji": "林",
+              "reading": "ばやし"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "を散歩する。"
+        }
+      ]
+    },
+    {
+      "kanji": "領",
+      "grade": 5,
+      "on": [
+        "リョウ"
+      ],
+      "kun": [
+        "えり"
+      ],
+      "stroke_count": 14,
+      "vocabulary": [
+        {
+          "id": "5-9818-89819818",
+          "word": "要領",
+          "parts": [
+            {
+              "kanji": "要",
+              "reading": "よう"
+            },
+            {
+              "kanji": "領",
+              "reading": "りょう"
+            }
+          ],
+          "okurigana": "よく勉強しよう",
+          "before": "",
+          "after": "よく勉強しよう。"
+        }
+      ]
+    },
+    {
+      "kanji": "額",
+      "grade": 5,
+      "on": [
+        "ガク"
+      ],
+      "kun": [
+        "ひたい"
+      ],
+      "stroke_count": 18,
+      "vocabulary": [
+        {
+          "id": "5-984d-5168984d",
+          "word": "全額",
+          "parts": [
+            {
+              "kanji": "全",
+              "reading": "ぜん"
+            },
+            {
+              "kanji": "額",
+              "reading": "がく"
+            }
+          ],
+          "okurigana": "支払う",
+          "before": "一度に",
+          "after": "を支はらう。"
+        },
+        {
+          "id": "5-984d-984d",
+          "word": "額",
+          "parts": [
+            {
+              "kanji": "額",
+              "reading": "ひたい"
+            }
+          ],
+          "okurigana": "",
+          "before": "",
+          "after": "にあせをかく。"
+        }
+      ]
+    },
+    {
+      "kanji": "飼",
+      "grade": 5,
+      "on": [
+        "シ"
+      ],
+      "kun": [
+        "か.う"
+      ],
+      "stroke_count": 13,
+      "vocabulary": [
+        {
+          "id": "5-98fc-98fc80b2",
+          "word": "飼育",
+          "parts": [
+            {
+              "kanji": "飼",
+              "reading": "し"
+            },
+            {
+              "kanji": "育",
+              "reading": "いく"
+            }
+          ],
+          "okurigana": "する",
+          "before": "犬を",
+          "after": "する。"
+        },
+        {
+          "id": "5-98fc-98fc",
+          "word": "飼",
+          "parts": [
+            {
+              "kanji": "飼",
+              "reading": "か"
+            }
+          ],
+          "okurigana": "う",
+          "before": "犬を",
+          "after": "。"
+        }
+      ]
+    }
+  ]
+}
